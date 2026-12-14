@@ -1,0 +1,2508 @@
+{
+  "categories": [
+    {
+      "slug": "diagnostics",
+      "title": "تشخیص و تصویربرداری",
+      "desc": "فوندوس کمرا، افتالموسکوپ اسکنینگ، اسکنر آلتراسونیک، پریمتر و اسلیت لمپ",
+      "title_en": "Diagnostics & Imaging",
+      "desc_en": "Fundus cameras, scanning ophthalmoscopes, ultrasound scanners, perimeters and slit lamps"
+    },
+    {
+      "slug": "laser",
+      "title": "لیزر و جراحی",
+      "desc": "لیزرهای یاگ، رتینا، دیود، اندو و SLT",
+      "title_en": "Laser & Surgery",
+      "desc_en": "Nd:YAG, retina, SLT, diode and endo lasers"
+    },
+    {
+      "slug": "refraction",
+      "title": "رفرکشن و بینایی‌سنجی",
+      "desc": "اتورفرکتومتر، فروپتر، لنزومتر، چارت، تریال ست، افتالموسکوپ و رتینوسکوپ",
+      "title_en": "Refraction & Optometry",
+      "desc_en": "Autorefractors, phoropters, lensmeters, charts, trial sets, ophthalmoscopes and retinoscopes"
+    },
+    {
+      "slug": "tonometry",
+      "title": "تونومتری",
+      "desc": "اندازه‌گیری فشار داخل چشم، تماسی و غیرتماسی",
+      "title_en": "Tonometry",
+      "desc_en": "Intraocular pressure measurement, contact and non-contact"
+    },
+    {
+      "slug": "units",
+      "title": "یونیت و مبلمان",
+      "desc": "یونیت چشم‌پزشکی، صندلی بیمار و پزشک، میز و تخت جراحی",
+      "title_en": "Units & Furniture",
+      "desc_en": "Ophthalmic units, patient and doctor chairs, tables and surgical beds"
+    },
+    {
+      "slug": "optics",
+      "title": "لنز و اپتیک",
+      "desc": "لنز تماسی طبی و لنزهای تشخیصی چشمی",
+      "title_en": "Lenses & Optics",
+      "desc_en": "Medical contact lenses and diagnostic ophthalmic lenses"
+    }
+  ],
+  "brands": [
+    {
+      "slug": "lazentra",
+      "name": "Lazentra",
+      "country": "آلمان",
+      "category": "laser",
+      "summary": "لیزرهای رومیزی و اسلیت‌لمپ برای اتاق لیزر",
+      "products": [
+        {
+          "fa": "لیزر یاگ ۱۰۶۴ نانومتر",
+          "en": "Nd:YAG Laser",
+          "model": "LQ-64",
+          "specs": [
+            {
+              "k": "طول موج",
+              "v": "۱۰۶۴ نانومتر",
+              "k_en": "Wavelength",
+              "v_en": "1064 nm"
+            },
+            {
+              "k": "انرژی خروجی",
+              "v": "۰٫۳ تا ۱۰٫۰ میلی‌ژول",
+              "k_en": "Output energy",
+              "v_en": "0.3 – 10.0 mJ"
+            },
+            {
+              "k": "نوع لیزر",
+              "v": "Nd:YAG کیو-سوئیچ",
+              "k_en": "Laser type",
+              "v_en": "Q-switched Nd:YAG"
+            },
+            {
+              "k": "کاربرد",
+              "v": "کپسولوتومی و ایریدوتومی",
+              "k_en": "Application",
+              "v_en": "Capsulotomy and iridotomy"
+            },
+            {
+              "k": "طراحی",
+              "v": "رومیزی",
+              "k_en": "Design",
+              "v_en": "Tabletop"
+            },
+            {
+              "k": "نمایشگر",
+              "v": "پنل رنگی ۷ اینچی",
+              "k_en": "Display",
+              "v_en": "7-inch colour panel"
+            }
+          ],
+          "year": 2024,
+          "description": "در مدل LQ-64، بخش اپتیکی و پنل کنترل روی یک پایهٔ رومیزی قرار گرفته‌اند. نمایشگر رو به کاربر است و فضای دو طرف میز برای دسترسی به تجهیزات جانبی آزاد می‌ماند.",
+          "description_en": "The LQ-64 places its optics and control panel on one tabletop base. The display faces the operator, leaving both sides of the desk free for accessories."
+        },
+        {
+          "fa": "لیزر سبز ۵۱۴ نانومتر",
+          "en": "514 Retina Laser",
+          "model": "LR-514",
+          "specs": [
+            {
+              "k": "طول موج",
+              "v": "۵۱۴ نانومتر (سبز)",
+              "k_en": "Wavelength",
+              "v_en": "514 nm (green)"
+            },
+            {
+              "k": "کاربرد",
+              "v": "فتوکوآگولاسیون شبکیه",
+              "k_en": "Application",
+              "v_en": "Retinal photocoagulation"
+            },
+            {
+              "k": "اپتیک",
+              "v": "کوپلینگ کواکسیال با آفست",
+              "k_en": "Optics",
+              "v_en": "Coaxial coupling with offset"
+            },
+            {
+              "k": "طراحی",
+              "v": "کنسول رومیزی با پنل جداگانه",
+              "k_en": "Design",
+              "v_en": "Desktop console with separate panel"
+            },
+            {
+              "k": "نمایشگر",
+              "v": "لمسی ۸ اینچی",
+              "k_en": "Display",
+              "v_en": "8-inch touchscreen"
+            },
+            {
+              "k": "اقلام همراه",
+              "v": "پایهٔ پنل و رابط اسلیت‌لمپ",
+              "k_en": "Included accessories",
+              "v_en": "Panel stand and slit lamp adapter"
+            }
+          ],
+          "year": 2021,
+          "description": "این مدل رومیزی از یک کنسول مستقل و رابط اپتیکی برای اسلیت‌لمپ تشکیل شده است. پنل لمسی از بخش اپتیکی جداست و می‌توان آن را در سمت راست یا چپ میز گذاشت. پایهٔ کوتاه کنسول، فضای بالای میز را برای نمایشگر دوم آزاد می‌گذارد.",
+          "description_en": "The LR-514 pairs a desktop console with a slit lamp optical adapter. Its separate touchscreen sits on either side of the table. The low console leaves room above it for a second monitor."
+        },
+        {
+          "fa": "لیزر ۵۳۲ نانومتر SLT",
+          "en": "532 SLT Laser",
+          "model": "LS-532",
+          "specs": [
+            {
+              "k": "طول موج",
+              "v": "۵۳۲ نانومتر",
+              "k_en": "Wavelength",
+              "v_en": "532 nm"
+            },
+            {
+              "k": "روش درمان",
+              "v": "SLT — ترابکولوپلاستی انتخابی",
+              "k_en": "Treatment method",
+              "v_en": "SLT — selective laser trabeculoplasty"
+            },
+            {
+              "k": "حالت شلیک",
+              "v": "Rapid-Trigger-Mode با نرخ تکرار بالا",
+              "k_en": "Firing mode",
+              "v_en": "Rapid-Trigger-Mode, high repetition rate"
+            },
+            {
+              "k": "کاربرد",
+              "v": "درمان گلوکوم",
+              "k_en": "Application",
+              "v_en": "Glaucoma treatment"
+            },
+            {
+              "k": "طراحی",
+              "v": "رومیزی یکپارچه",
+              "k_en": "Design",
+              "v_en": "Integrated tabletop unit"
+            },
+            {
+              "k": "نمایشگر",
+              "v": "لمسی ۱۰ اینچی",
+              "k_en": "Display",
+              "v_en": "10-inch touchscreen"
+            }
+          ],
+          "year": 2026,
+          "description": "در LS-532 پنل و پایهٔ اپتیکی به‌صورت یکپارچه طراحی شده‌اند. صفحه‌نمایش زاویه‌دار و مسیر عبور کابل در پشت پایه، سطح جلوی میز را خلوت نگه می‌دارند.",
+          "description_en": "The LS-532 combines the optical stand and controls in a single assembly. An angled screen and rear cable channel keep the front of the desk clear."
+        },
+        {
+          "fa": "لیزر اندو ۵۱۴ نانومتر",
+          "en": "Endo Laser",
+          "model": "LE-514",
+          "specs": [
+            {
+              "k": "طول موج",
+              "v": "۵۱۴ نانومتر (آرگون)",
+              "k_en": "Wavelength",
+              "v_en": "514 nm (argon)"
+            },
+            {
+              "k": "توان",
+              "v": "تا ۱٫۵ وات",
+              "k_en": "Power",
+              "v_en": "Up to 1.5 W"
+            },
+            {
+              "k": "حالت‌های کاری",
+              "v": "پیوسته، پالسی و تک‌پالس",
+              "k_en": "Operating modes",
+              "v_en": "Continuous, pulsed and single-pulse"
+            },
+            {
+              "k": "پروب",
+              "v": "قابل استفاده مشترک با LD-810",
+              "k_en": "Probe",
+              "v_en": "Shares probes with LD-810"
+            },
+            {
+              "k": "طراحی",
+              "v": "کنسول قابل نصب روی ترالی",
+              "k_en": "Design",
+              "v_en": "Trolley-mounted console"
+            },
+            {
+              "k": "نمایشگر",
+              "v": "رنگی ۷ اینچی",
+              "k_en": "Display",
+              "v_en": "7-inch colour display"
+            }
+          ],
+          "year": 2022,
+          "description": "کنسول LE-514 برای قرار گرفتن روی ترالی تجهیزات طراحی شده است. محفظهٔ کناری و سینی جداشونده برای نظم دادن به کابل‌ها و لوازم همراه در نظر گرفته شده‌اند.",
+          "description_en": "The LE-514 console fits on an equipment trolley. A side compartment and removable tray keep cables and accessories together."
+        },
+        {
+          "fa": "لیزر دیود ۸۱۰ نانومتر",
+          "en": "Diode Laser",
+          "model": "LD-810",
+          "specs": [
+            {
+              "k": "طول موج",
+              "v": "۸۱۰ نانومتر (دیود)",
+              "k_en": "Wavelength",
+              "v_en": "810 nm (diode)"
+            },
+            {
+              "k": "توان",
+              "v": "۱٫۵ وات پیوسته با پالس میکروثانیه",
+              "k_en": "Power",
+              "v_en": "1.5 W continuous with microsecond pulsing"
+            },
+            {
+              "k": "طراحی",
+              "v": "فشرده و قابل حمل، مناسب سرپایی",
+              "k_en": "Design",
+              "v_en": "Compact and portable, suited to outpatient use"
+            },
+            {
+              "k": "نمایشگر",
+              "v": "لمسی ۵ اینچی",
+              "k_en": "Display",
+              "v_en": "5-inch touchscreen"
+            },
+            {
+              "k": "محفظه حمل",
+              "v": "کیف با جداکنندهٔ داخلی",
+              "k_en": "Carrying case",
+              "v_en": "Divided travel case"
+            }
+          ],
+          "year": 2023,
+          "description": "بدنهٔ جمع‌وجور LD-810 با دستهٔ تاشو و کیف تقسیم‌بندی‌شده برای جابه‌جایی بین اتاق‌ها طراحی شده است. نمایشگر روی سطح شیب‌دار جلوی دستگاه قرار دارد.",
+          "description_en": "The LD-810 has a folding handle and a divided case for moving between rooms. Its display sits on the sloped front face of the enclosure."
+        },
+        {
+          "fa": "اسلیت لمپ",
+          "en": "Slit Lamp",
+          "year": 2025,
+          "model": "LL-30",
+          "description": "این اسلیت‌لمپ رومیزی یک بازوی نور و میکروسکوپ دوچشمی روی پایهٔ مشترک دارد. فضای پشت چشمی برای اضافه‌کردن رابط دوربین در نظر گرفته شده است.",
+          "description_en": "This tabletop slit lamp combines a lighting arm and binocular microscope on one base. The eyepiece assembly leaves room for an optional camera adapter.",
+          "specs": [
+            {
+              "k": "طراحی",
+              "v": "رومیزی با بازوی نور",
+              "k_en": "Design",
+              "v_en": "Tabletop with illumination arm"
+            },
+            {
+              "k": "بزرگ‌نمایی",
+              "v": "۱۰، ۱۶ و ۲۵ برابر",
+              "k_en": "Magnification",
+              "v_en": "10×, 16× and 25×"
+            },
+            {
+              "k": "منبع نور",
+              "v": "ال‌ای‌دی سفید",
+              "k_en": "Light source",
+              "v_en": "White LED"
+            },
+            {
+              "k": "چشمی",
+              "v": "دوچشمی قابل تنظیم",
+              "k_en": "Eyepiece",
+              "v_en": "Adjustable binocular"
+            },
+            {
+              "k": "ثبت تصویر",
+              "v": "رابط دوربین اختیاری",
+              "k_en": "Image capture",
+              "v_en": "Optional camera adapter"
+            }
+          ]
+        }
+      ],
+      "aliases": [
+        "لازنترا"
+      ],
+      "country_en": "Germany",
+      "summary_en": "Desktop lasers and slit lamps for laser suites",
+      "long": [
+        "لازنترا در کنار لیزرهای رومیزی، اسلیت‌لمپ هم عرضه می‌کند. در فهرست زیر می‌توانید مدل‌های یاگ، دیود و لیزر سبز را بر اساس طول موج و نوع دستگاه بررسی کنید."
+      ],
+      "long_en": [
+        "Lazentra pairs its desktop lasers with slit lamps. Browse the YAG, diode and green laser models below by wavelength and instrument type."
+      ]
+    },
+    {
+      "slug": "retinova",
+      "name": "Retinova",
+      "country": "ایتالیا",
+      "category": "diagnostics",
+      "summary": "دوربین‌های فوندوس و اسکنرهای تصویربرداری شبکیه",
+      "products": [
+        {
+          "fa": "فوندوس کمرا",
+          "en": "Fundus Camera",
+          "model": "RN-42",
+          "specs": [
+            {
+              "k": "میدان دید",
+              "v": "۴۵ × ۴۰ درجه در یک تصویر",
+              "k_en": "Field of view",
+              "v_en": "45° × 40° in a single capture"
+            },
+            {
+              "k": "موزاییک",
+              "v": "تا ۸۳ × ۷۸ درجه با ترکیب ۹ ناحیه",
+              "k_en": "Mosaic",
+              "v_en": "Up to 83° × 78° from 9 combined fields"
+            },
+            {
+              "k": "حداقل قطر مردمک",
+              "v": "۲٫۵ میلی‌متر — بدون نیاز به قطره",
+              "k_en": "Minimum pupil diameter",
+              "v_en": "2.5 mm — no dilation required"
+            },
+            {
+              "k": "فناوری",
+              "v": "TrueColor کانفوکال با نور سفید LED",
+              "k_en": "Technology",
+              "v_en": "TrueColor confocal with white LED"
+            },
+            {
+              "k": "طراحی",
+              "v": "رومیزی با پایهٔ ثابت",
+              "k_en": "Design",
+              "v_en": "Fixed tabletop base"
+            },
+            {
+              "k": "خروجی گزارش",
+              "v": "JPEG و PNG",
+              "k_en": "Report formats",
+              "v_en": "JPEG and PNG"
+            }
+          ],
+          "year": 2025,
+          "description": "دوربین RN-42 عکس‌های رنگی را به‌صورت تکی یا موزاییکی در یک پرونده نگه می‌دارد. نمای بندانگشتی هر عکس کنار تصویر ترکیبی باقی می‌ماند تا مرور مجموعه آسان باشد.",
+          "description_en": "The RN-42 stores single colour images and mosaics in one record. Thumbnails of the source frames remain next to the composite for easy review."
+        },
+        {
+          "fa": "افتالموسکوپ اسکنینگ ال‌ای‌دی",
+          "en": "Scanning LED Ophthalmoscope – SLO",
+          "model": "RN-70",
+          "specs": [
+            {
+              "k": "میدان دید",
+              "v": "۶۰ درجه در یک تصویر",
+              "k_en": "Field of view",
+              "v_en": "60° in a single capture"
+            },
+            {
+              "k": "موزاییک خودکار",
+              "v": "تا ۱۱۰ درجه",
+              "k_en": "Automatic mosaic",
+              "v_en": "Up to 110°"
+            },
+            {
+              "k": "موزاییک دستی",
+              "v": "تا ۱۵۰ درجه",
+              "k_en": "Manual mosaic",
+              "v_en": "Up to 150°"
+            },
+            {
+              "k": "حداقل قطر مردمک",
+              "v": "۲٫۵ میلی‌متر",
+              "k_en": "Minimum pupil diameter",
+              "v_en": "2.5 mm"
+            },
+            {
+              "k": "منبع نور",
+              "v": "نور سفید — تصویربرداری رنگ واقعی",
+              "k_en": "Light source",
+              "v_en": "White light — true colour imaging"
+            },
+            {
+              "k": "طراحی",
+              "v": "رومیزی با ایستگاه کاری",
+              "k_en": "Design",
+              "v_en": "Desktop with workstation"
+            },
+            {
+              "k": "خروجی گزارش",
+              "v": "JPEG و TIFF",
+              "k_en": "Report formats",
+              "v_en": "JPEG and TIFF"
+            }
+          ],
+          "year": 2023,
+          "description": "در مدل RN-70 تصویر اسکن‌شده و نقشهٔ موزاییک در دو بخش مجزا نمایش داده می‌شوند. می‌توان مجموعهٔ عکس‌های هر نوبت را به تفکیک تاریخ در بایگانی مرور کرد.",
+          "description_en": "The RN-70 displays the scanned image and its mosaic map in separate panes. The archive groups each series by date for later review."
+        }
+      ],
+      "aliases": [
+        "رتینووا"
+      ],
+      "country_en": "Italy",
+      "summary_en": "Fundus cameras and retinal scanners",
+      "long": [
+        "رتینووا دو شیوهٔ ثبت تصویر شبکیه را در یک مجموعه گرد آورده است. دوربین فوندوس و افتالموسکوپ اسکنینگ این برند را می‌توانید از نظر نوع نور و نحوهٔ ثبت تصویر مقایسه کنید."
+      ],
+      "long_en": [
+        "Retinova offers two ways to capture retinal images. Compare the light source and capture method of its fundus camera and scanning ophthalmoscope."
+      ]
+    },
+    {
+      "slug": "elviro",
+      "name": "Elviro",
+      "country": "ژاپن",
+      "category": "refraction",
+      "summary": "افتالموسکوپ، رتینوسکوپ و لوپ دوچشمی",
+      "products": [
+        {
+          "fa": "افتالموسکوپ و رتینوسکوپ",
+          "en": "Ophthalmoscope and Retinoscope",
+          "year": 2021,
+          "model": "EL-12",
+          "description": "در این مجموعه دو سری اپتیکی با یک دستهٔ مشترک ارائه می‌شوند. برای هر سری جای جداگانه‌ای داخل کیف وجود دارد و پایهٔ شارژ روی میز قرار می‌گیرد.",
+          "description_en": "Two optical heads share one handle in the EL-12 set. Each head has a fitted recess in the case, and the charging dock sits on a desk.",
+          "specs": [
+            {
+              "k": "طراحی",
+              "v": "دو سری با دستهٔ مشترک",
+              "k_en": "Design",
+              "v_en": "Two heads, one handle"
+            },
+            {
+              "k": "منبع نور",
+              "v": "ال‌ای‌دی",
+              "k_en": "Light source",
+              "v_en": "LED"
+            },
+            {
+              "k": "منبع تغذیه",
+              "v": "باتری شارژی",
+              "k_en": "Power supply",
+              "v_en": "Rechargeable battery"
+            },
+            {
+              "k": "اقلام همراه",
+              "v": "پایهٔ شارژ و کیف",
+              "k_en": "Included accessories",
+              "v_en": "Charging dock and case"
+            }
+          ]
+        },
+        {
+          "fa": "افتالموسکوپ ایندایرکت دوچشمی",
+          "en": "Indirect Binocular Ophthalmoscope",
+          "year": 2024,
+          "model": "EI-40",
+          "description": "در EI-40 مجموعهٔ اپتیکی روی هدبند قرار می‌گیرد و پنل باتری در پشت آن است. بالشتک پیشانی جدا می‌شود و کیف سخت، فضای جداگانه‌ای برای شارژر دارد.",
+          "description_en": "The EI-40 mounts its optics on a headband with the battery at the rear. A removable forehead pad and a dedicated charger compartment complete the kit.",
+          "specs": [
+            {
+              "k": "طراحی",
+              "v": "هدبند قابل تنظیم",
+              "k_en": "Design",
+              "v_en": "Adjustable headband"
+            },
+            {
+              "k": "منبع نور",
+              "v": "ال‌ای‌دی سفید",
+              "k_en": "Light source",
+              "v_en": "White LED"
+            },
+            {
+              "k": "منبع تغذیه",
+              "v": "باتری شارژی",
+              "k_en": "Power supply",
+              "v_en": "Rechargeable battery"
+            },
+            {
+              "k": "محفظه حمل",
+              "v": "کیف سخت",
+              "k_en": "Carrying case",
+              "v_en": "Rigid case"
+            }
+          ]
+        },
+        {
+          "fa": "لوپ دوچشمی",
+          "en": "Binocular Loupe",
+          "year": 2020,
+          "model": "EB-25",
+          "description": "این لوپ روی فریم سبک نصب شده و بخش دوچشمی آن به بالا جمع می‌شود. در جعبه، فضا برای بند نگهدارنده و محافظ جانبی فریم وجود دارد.",
+          "description_en": "This loupe has flip-up binocular optics on a lightweight frame. Its box also holds a retaining strap and side shields.",
+          "specs": [
+            {
+              "k": "بزرگ‌نمایی",
+              "v": "۲٫۵ برابر",
+              "k_en": "Magnification",
+              "v_en": "2.5×"
+            },
+            {
+              "k": "فریم",
+              "v": "آلیاژ آلومینیوم",
+              "k_en": "Frame",
+              "v_en": "Aluminium alloy"
+            },
+            {
+              "k": "طراحی",
+              "v": "اپتیک تاشو",
+              "k_en": "Design",
+              "v_en": "Flip-up optics"
+            },
+            {
+              "k": "اقلام همراه",
+              "v": "بند و محافظ جانبی",
+              "k_en": "Included accessories",
+              "v_en": "Strap and side shields"
+            }
+          ]
+        }
+      ],
+      "aliases": [
+        "الویرو"
+      ],
+      "country_en": "Japan",
+      "summary_en": "Ophthalmoscopes, retinoscopes and binocular loupes",
+      "long": [
+        "الویرو ابزارهای معاینهٔ دستی و دوچشمی را در یک خانواده عرضه می‌کند. این مجموعه از رتینوسکوپ دستی تا لوپ و افتالموسکوپ دوچشمی را در بر می‌گیرد."
+      ],
+      "long_en": [
+        "Elviro brings handheld and binocular instruments together in one range, from retinoscopes to loupes and indirect ophthalmoscopes."
+      ]
+    },
+    {
+      "slug": "lenvera",
+      "name": "Lenvera",
+      "country": "آمریکا",
+      "category": "optics",
+      "summary": "لنزهای تشخیصی برای معاینهٔ چشم",
+      "products": [
+        {
+          "fa": "لنز تشخیصی چشمی",
+          "en": "Diagnostic Ophthalmic Lens",
+          "year": 2022,
+          "model": "LV-78",
+          "description": "این عدسی در یک حلقهٔ فلزی شیاردار قرار دارد. کد مدل روی لبه حک شده و بدون خارج‌کردن لنز از جعبهٔ شفاف دیده می‌شود.",
+          "description_en": "The LV-78 sits in a ribbed metal ring. The model code is engraved on the rim and remains visible through the clear case.",
+          "specs": [
+            {
+              "k": "نوع عدسی",
+              "v": "تشخیصی غیرتماسی",
+              "k_en": "Lens type",
+              "v_en": "Non-contact diagnostic"
+            },
+            {
+              "k": "جنس عدسی",
+              "v": "شیشهٔ اپتیکی",
+              "k_en": "Lens material",
+              "v_en": "Optical glass"
+            },
+            {
+              "k": "پوشش",
+              "v": "ضدبازتاب",
+              "k_en": "Finish",
+              "v_en": "Anti-reflective"
+            },
+            {
+              "k": "نگهدارنده",
+              "v": "حلقهٔ شیاردار",
+              "k_en": "Holder",
+              "v_en": "Ribbed ring"
+            },
+            {
+              "k": "بسته‌بندی",
+              "v": "جعبهٔ شفاف تکی",
+              "k_en": "Packaging",
+              "v_en": "Single clear case"
+            }
+          ]
+        }
+      ],
+      "aliases": [
+        "لنورا"
+      ],
+      "country_en": "USA",
+      "summary_en": "Diagnostic lenses for eye examinations",
+      "long": [
+        "لنورا روی اپتیک معاینه تمرکز دارد. هنگام انتخاب لنز از این مجموعه، می‌توانید نوع اتصال و سازگاری آن با دستگاه مطب را بررسی کنید."
+      ],
+      "long_en": [
+        "Lenvera specialises in examination optics. Its lens range is organised around mounting options and compatibility with existing instruments."
+      ]
+    },
+    {
+      "slug": "mirelio",
+      "name": "Mirelio",
+      "country": "ژاپن",
+      "category": "optics",
+      "summary": "لنزهای تماسی طبی با نمره‌های متنوع",
+      "products": [
+        {
+          "fa": "لنز تماسی طبی",
+          "en": "Medical Contact Lens",
+          "year": 2025,
+          "model": "ML-S1",
+          "description": "لنز نرم سری S1 در بسته‌های تکی با شناسهٔ برجسته عرضه می‌شود. روی جعبهٔ بیرونی، کد هر بسته و مشخصات سری کنار هم قابل مشاهده‌اند.",
+          "description_en": "The S1 soft lenses come in individually marked blister packs. The outer box groups pack identifiers and series details on one label.",
+          "specs": [
+            {
+              "k": "نوع عدسی",
+              "v": "نرم کروی",
+              "k_en": "Lens type",
+              "v_en": "Soft spherical"
+            },
+            {
+              "k": "جنس عدسی",
+              "v": "سیلیکون هیدروژل",
+              "k_en": "Lens material",
+              "v_en": "Silicone hydrogel"
+            },
+            {
+              "k": "رنگ",
+              "v": "آبی روشن",
+              "k_en": "Colour",
+              "v_en": "Pale blue"
+            },
+            {
+              "k": "بسته‌بندی",
+              "v": "۶ محفظهٔ تکی",
+              "k_en": "Packaging",
+              "v_en": "6 individual blisters"
+            }
+          ]
+        }
+      ],
+      "aliases": [
+        "میرلیو"
+      ],
+      "country_en": "Japan",
+      "summary_en": "Prescription contact lenses in a range of powers",
+      "long": [
+        "میرلیو عدسی‌های تماسی را بر پایهٔ توان اپتیکی و اندازه دسته‌بندی می‌کند تا مرور مدل‌ها برای مراکز اپتومتری آسان‌تر باشد."
+      ],
+      "long_en": [
+        "Mirelio groups its contact lenses by optical power and size to make the range easier for optometry practices to browse."
+      ]
+    },
+    {
+      "slug": "visento",
+      "name": "Visento",
+      "country": "تایوان",
+      "category": "diagnostics",
+      "summary": "دوربین‌های سبک برای تصویربرداری سیار از شبکیه",
+      "products": [
+        {
+          "fa": "فوندوس کمرا پرتابل",
+          "en": "Portable Fundus Camera",
+          "model": "VS-20",
+          "specs": [
+            {
+              "k": "میدان دید",
+              "v": "۴۵ درجه",
+              "k_en": "Field of view",
+              "v_en": "45°"
+            },
+            {
+              "k": "رزولوشن",
+              "v": "۵ مگاپیکسل — ۲۵۹۲ × ۱۹۴۴",
+              "k_en": "Resolution",
+              "v_en": "5 MP — 2592 × 1944"
+            },
+            {
+              "k": "نمایشگر",
+              "v": "لمسی رنگی ۳٫۵ اینچ",
+              "k_en": "Display",
+              "v_en": "3.5-inch colour touchscreen"
+            },
+            {
+              "k": "وزن",
+              "v": "۵۰۰ گرم",
+              "k_en": "Weight",
+              "v_en": "500 g"
+            },
+            {
+              "k": "نقاط تثبیت",
+              "v": "۷ نقطه داخلی",
+              "k_en": "Fixation targets",
+              "v_en": "7 internal targets"
+            },
+            {
+              "k": "اتصال",
+              "v": "Wi-Fi، بدون نیاز به قطره",
+              "k_en": "Connectivity",
+              "v_en": "Wi-Fi, no dilation required"
+            },
+            {
+              "k": "طراحی",
+              "v": "دستی",
+              "k_en": "Design",
+              "v_en": "Handheld"
+            }
+          ],
+          "year": 2024,
+          "description": "در VS-20 نمایشگر و دوربین در یک بدنهٔ دستی جای گرفته‌اند. پیش‌نمایش عکس‌ها روی خود دستگاه دیده می‌شود و برای حمل آن کیف دارای جایگاه جداگانهٔ لوازم همراه وجود دارد.",
+          "description_en": "The VS-20 combines the camera and display in a handheld unit. Images can be reviewed on the camera, and the carrying case separates the accessories from the body."
+        }
+      ],
+      "aliases": [
+        "ویزنتو"
+      ],
+      "country_en": "Taiwan",
+      "summary_en": "Lightweight cameras for mobile retinal imaging",
+      "long": [
+        "ویزنتو تجهیزات تصویربرداری را برای تیم‌هایی طراحی می‌کند که بین چند مرکز رفت‌وآمد دارند. دوربین دستی این مجموعه همراه با کیف و لوازم جانبی معرفی شده است."
+      ],
+      "long_en": [
+        "Visento designs imaging equipment for teams working across several sites. The handheld camera is presented alongside its carrying kit."
+      ]
+    },
+    {
+      "slug": "tonelio",
+      "name": "Tonelio",
+      "country": "تایوان",
+      "category": "tonometry",
+      "summary": "تجهیزات رومیزی سنجش غیرتماسی فشار چشم",
+      "products": [
+        {
+          "fa": "تونومتر غیرتماسی اتوماتیک",
+          "en": "Automatic Non-Contact Tonometer",
+          "model": "TN-30",
+          "specs": [
+            {
+              "k": "محدوده اندازه‌گیری",
+              "v": "۱ تا ۶۰ میلی‌متر جیوه",
+              "k_en": "Measurement range",
+              "v_en": "1 – 60 mmHg"
+            },
+            {
+              "k": "حالت‌های محدوده",
+              "v": "خودکار / ۳۰ / ۶۰ میلی‌متر جیوه",
+              "k_en": "Range modes",
+              "v_en": "Auto / 30 / 60 mmHg"
+            },
+            {
+              "k": "روش",
+              "v": "پاف هوا، بدون تماس با قرنیه",
+              "k_en": "Method",
+              "v_en": "Air puff, no corneal contact"
+            },
+            {
+              "k": "طراحی",
+              "v": "رومیزی",
+              "k_en": "Design",
+              "v_en": "Tabletop"
+            },
+            {
+              "k": "نمایشگر",
+              "v": "رنگی ۷ اینچی",
+              "k_en": "Display",
+              "v_en": "7-inch colour display"
+            },
+            {
+              "k": "خروجی گزارش",
+              "v": "چاپگر حرارتی داخلی",
+              "k_en": "Report formats",
+              "v_en": "Built-in thermal printer"
+            }
+          ],
+          "year": 2023,
+          "description": "در تونومتر TN-30 نمایشگر و چاپگر روی یک شاسی رومیزی قرار دارند. صفحهٔ نتایج، سوابق دو چشم را در دو ستون مجزا نشان می‌دهد و آخرین گزارش در حافظه می‌ماند.",
+          "description_en": "The TN-30 integrates a display and printer in a tabletop chassis. Results appear in separate columns for each eye, with the most recent report retained in memory."
+        }
+      ],
+      "aliases": [
+        "تونلیو"
+      ],
+      "country_en": "Taiwan",
+      "summary_en": "Desktop instruments for non-contact tonometry",
+      "long": [
+        "تونلیو دستگاه‌های رومیزی را برای ایستگاه سنجش فشار چشم طراحی می‌کند. در مدل این مجموعه، نمایشگر و کنترل‌ها در یک بدنه قرار گرفته‌اند."
+      ],
+      "long_en": [
+        "Tonelio develops desktop instruments for tonometry stations. Its featured model combines the display and controls in a single housing."
+      ]
+    },
+    {
+      "slug": "orvilo",
+      "name": "Orvilo",
+      "country": "ایتالیا",
+      "category": "refraction",
+      "summary": "رفرکتورهای قابل حمل و اسکرینرهای دوچشمی",
+      "products": [
+        {
+          "fa": "اسکرینر دوچشمی",
+          "en": "Binocular Refractometer & Visual Analyzer",
+          "model": "OV-2",
+          "specs": [
+            {
+              "k": "محدوده اسفر",
+              "v": "۱۵± دیوپتر",
+              "k_en": "Sphere range",
+              "v_en": "±15 D"
+            },
+            {
+              "k": "محدوده سیلندر",
+              "v": "۵± دیوپتر، گام ۰٫۲۵",
+              "k_en": "Cylinder range",
+              "v_en": "±5 D, 0.25 D steps"
+            },
+            {
+              "k": "محور",
+              "v": "۱ تا ۱۸۰ درجه، دقت ۵± درجه",
+              "k_en": "Axis",
+              "v_en": "1° – 180°, ±5° accuracy"
+            },
+            {
+              "k": "قطر مردمک",
+              "v": "۴ تا ۱۱ میلی‌متر",
+              "k_en": "Pupil diameter",
+              "v_en": "4 – 11 mm"
+            },
+            {
+              "k": "فاصله دو مردمک",
+              "v": "۳۰ تا ۱۲۰ میلی‌متر",
+              "k_en": "Pupillary distance",
+              "v_en": "30 – 120 mm"
+            },
+            {
+              "k": "روش",
+              "v": "فوتورتینوسکوپی اکسنتریک با نور مادون قرمز",
+              "k_en": "Method",
+              "v_en": "Eccentric photoretinoscopy using infrared"
+            }
+          ],
+          "year": 2022,
+          "description": "مدل OV-2 داده‌های دو چشم و فاصلهٔ مردمک‌ها را در یک گزارش کنار هم می‌گذارد. برای مرور پرونده‌ها، نمایشگر دستگاه بین فهرست افراد و نمای جزئیات جابه‌جا می‌شود.",
+          "description_en": "The OV-2 brings both eyes and pupillary distance into one report. Its display switches between the record list and a detailed view."
+        },
+        {
+          "fa": "رفرکتور چشمی پرتابل",
+          "en": "Portable Refractor",
+          "model": "OV-6",
+          "specs": [
+            {
+              "k": "محدوده رفرکشن",
+              "v": "۱۵− تا ۱۵+ دیوپتر",
+              "k_en": "Refraction range",
+              "v_en": "−15 D to +15 D"
+            },
+            {
+              "k": "زمان اندازه‌گیری",
+              "v": "کمتر از ۳ ثانیه",
+              "k_en": "Measurement time",
+              "v_en": "Under 3 seconds"
+            },
+            {
+              "k": "شرایط نور",
+              "v": "تیوب داخلی نقش اتاق تاریک را دارد",
+              "k_en": "Lighting",
+              "v_en": "Built-in tube acts as a dark room"
+            },
+            {
+              "k": "اتصال",
+              "v": "اپلیکیشن تبلت برای ذخیره و اشتراک نتایج",
+              "k_en": "Connectivity",
+              "v_en": "Tablet app for storing and sharing results"
+            },
+            {
+              "k": "طراحی",
+              "v": "دستی",
+              "k_en": "Design",
+              "v_en": "Handheld"
+            },
+            {
+              "k": "منبع تغذیه",
+              "v": "باتری شارژی",
+              "k_en": "Power supply",
+              "v_en": "Rechargeable battery"
+            }
+          ],
+          "year": 2025,
+          "description": "بدنهٔ دستی OV-6 جایگاه مستقلی برای تبلت ندارد و همراه یک برنامهٔ جداگانه عرضه می‌شود. کیف حمل برای دستگاه، شارژر و تبلت بخش‌بندی شده است.",
+          "description_en": "The handheld OV-6 works with a separate tablet application. Its travel case has dedicated compartments for the device, charger and tablet."
+        }
+      ],
+      "aliases": [
+        "اورویلو"
+      ],
+      "country_en": "Italy",
+      "summary_en": "Portable refractors and binocular screeners",
+      "long": [
+        "اورویلو برای معاینه‌های سیار دو مدل دارد. اسکرینر دوچشمی و رفرکتور قابل حمل را می‌توانید از نظر ابعاد و شیوهٔ استقرار مقایسه کنید."
+      ],
+      "long_en": [
+        "Orvilo offers two portable options. Compare the size and setup of its binocular screener and portable refractor."
+      ]
+    },
+    {
+      "slug": "chartiva",
+      "name": "Chartiva",
+      "country": "کره جنوبی",
+      "category": "refraction",
+      "summary": "چارت بینایی، فروپتر و دستگاه‌های سنجش عیوب انکساری",
+      "products": [
+        {
+          "fa": "اتورفرکتوکراتومتر",
+          "en": "Auto Refractokeratometer",
+          "model": "CR-11",
+          "specs": [
+            {
+              "k": "قدرت اسفر",
+              "v": "۳۰− تا ۲۲+ دیوپتر",
+              "k_en": "Sphere power",
+              "v_en": "−30 D to +22 D"
+            },
+            {
+              "k": "قدرت سیلندر",
+              "v": "۰ تا ۱۰± دیوپتر",
+              "k_en": "Cylinder power",
+              "v_en": "0 to ±10 D"
+            },
+            {
+              "k": "محور",
+              "v": "۱ تا ۱۸۰ درجه",
+              "k_en": "Axis",
+              "v_en": "1° – 180°"
+            },
+            {
+              "k": "فاصله دو مردمک",
+              "v": "۱۰ تا ۸۵ میلی‌متر",
+              "k_en": "Pupillary distance",
+              "v_en": "10 – 85 mm"
+            },
+            {
+              "k": "قدرت قرنیه",
+              "v": "۳۳ تا ۶۷٫۵ دیوپتر",
+              "k_en": "Corneal power",
+              "v_en": "33 – 67.5 D"
+            },
+            {
+              "k": "شعاع انحنا",
+              "v": "۵٫۰ تا ۱۰٫۲ میلی‌متر",
+              "k_en": "Radius of curvature",
+              "v_en": "5.0 – 10.2 mm"
+            }
+          ],
+          "year": 2024,
+          "description": "مدل CR-11 اطلاعات رفرکشن و انحنای قرنیه را روی یک برگه نمایش می‌دهد. مقادیر مربوط به هر چشم در یک ستون مجزا قرار می‌گیرند و نسخهٔ چاپی همین ترتیب را حفظ می‌کند.",
+          "description_en": "The CR-11 presents refraction and corneal curvature on the same sheet. Each eye has its own column, and the printed report retains that layout."
+        },
+        {
+          "fa": "فروپتر",
+          "en": "Auto Phoropter",
+          "year": 2026,
+          "model": "CF-60",
+          "description": "فروپتر CF-60 از یک هد دوچشمی و پنل کنترل جداگانه تشکیل شده است. رابط چارت و جایگاه پنل روی میز، بخش‌های نمایش و کنترل را از هم جدا نگه می‌دارند.",
+          "description_en": "The CF-60 combines a binocular head with a separate controller. Its chart interface and desktop console keep display and control functions separate.",
+          "specs": [
+            {
+              "k": "طراحی",
+              "v": "هد دوچشمی بازویی",
+              "k_en": "Design",
+              "v_en": "Arm-mounted binocular head"
+            },
+            {
+              "k": "کنترل",
+              "v": "پنل لمسی و گردونه",
+              "k_en": "Control",
+              "v_en": "Touch panel and rotary dial"
+            },
+            {
+              "k": "نمایشگر",
+              "v": "۸ اینچی",
+              "k_en": "Display",
+              "v_en": "8-inch"
+            },
+            {
+              "k": "اتصال",
+              "v": "رابط چارت و USB",
+              "k_en": "Connectivity",
+              "v_en": "Chart interface and USB"
+            },
+            {
+              "k": "نحوه نصب",
+              "v": "روی بازوی یونیت",
+              "k_en": "Mounting",
+              "v_en": "Unit arm"
+            }
+          ]
+        },
+        {
+          "fa": "اتو چارت پروژکتور",
+          "en": "Chart Projector",
+          "model": "CP-28",
+          "specs": [
+            {
+              "k": "نمایشگر",
+              "v": "LED TFT LCD با وضوح ۱۲۸۰ × ۱۰۲۴",
+              "k_en": "Display",
+              "v_en": "LED TFT LCD, 1280 × 1024"
+            },
+            {
+              "k": "روشنایی",
+              "v": "۲۵۰ کندلا بر متر مربع",
+              "k_en": "Brightness",
+              "v_en": "250 cd/m²"
+            },
+            {
+              "k": "لامپ",
+              "v": "LED یا هالوژن، قابل انتخاب",
+              "k_en": "Lamp",
+              "v_en": "LED or halogen, selectable"
+            },
+            {
+              "k": "کنترل",
+              "v": "بی‌سیم، هماهنگ با فروپتر",
+              "k_en": "Control",
+              "v_en": "Wireless, synchronised with the phoropter"
+            }
+          ],
+          "year": 2019,
+          "description": "بدنهٔ پروژکتور CP-28 روی یک پایهٔ زاویه‌پذیر قرار دارد. کنترل بی‌سیم آن کلیدهای مجزا برای انتخاب چارت و تغییر روشنایی دارد.",
+          "description_en": "The CP-28 projector sits on an adjustable stand. Its wireless remote has separate keys for chart selection and brightness."
+        },
+        {
+          "fa": "ال‌ای‌دی چارت",
+          "en": "LED Chart",
+          "year": 2023,
+          "model": "CL-24",
+          "description": "در این مدل، چارت روی یک نمایشگر دیواری مستقل قرار دارد. فهرست نمادها و حروف از طریق کنترل دستی در دسترس است و کابل‌ها از پشت قاب خارج می‌شوند.",
+          "description_en": "The CL-24 is a self-contained wall display. A handheld remote opens the library of symbols and letters, while cables exit behind the frame.",
+          "specs": [
+            {
+              "k": "نمایشگر",
+              "v": "۲۴ اینچی Full HD",
+              "k_en": "Display",
+              "v_en": "24-inch Full HD"
+            },
+            {
+              "k": "کنترل",
+              "v": "کنترل بی‌سیم",
+              "k_en": "Control",
+              "v_en": "Wireless remote"
+            },
+            {
+              "k": "چارت‌ها",
+              "v": "حروف، اعداد و نمادها",
+              "k_en": "Charts",
+              "v_en": "Letters, numbers and symbols"
+            },
+            {
+              "k": "نحوه نصب",
+              "v": "دیواری",
+              "k_en": "Mounting",
+              "v_en": "Wall mount"
+            },
+            {
+              "k": "اتصال",
+              "v": "HDMI و USB",
+              "k_en": "Connectivity",
+              "v_en": "HDMI and USB"
+            }
+          ]
+        }
+      ],
+      "aliases": [
+        "چارتیوا"
+      ],
+      "country_en": "South Korea",
+      "summary_en": "Acuity charts, phoropters and refraction instruments",
+      "long": [
+        "چارتیوا تجهیزات اتاق رفرکشن را از دستگاه سنجش تا نمایشگر چارت پوشش می‌دهد. چارت دیجیتال و مدل پروژکتوری برای چیدمان‌های متفاوت عرضه شده‌اند."
+      ],
+      "long_en": [
+        "Chartiva equips refraction rooms from the measuring station to the chart display. Its digital chart and projector suit different room layouts."
+      ]
+    },
+    {
+      "slug": "sedaro",
+      "name": "Sedaro",
+      "country": "ایتالیا",
+      "category": "units",
+      "summary": "یونیت و صندلی برای اتاق‌های معاینهٔ کوچک",
+      "products": [
+        {
+          "fa": "یونیت چشم‌پزشکی",
+          "en": "Ophthalmic Unit",
+          "year": 2022,
+          "model": "SU-2",
+          "description": "یونیت SU-2 دو جایگاه برای دستگاه‌های رومیزی دارد. صفحهٔ کشویی و محفظهٔ عبور کابل در یک سمت صندلی قرار گرفته‌اند تا فضای سمت دیگر باز بماند.",
+          "description_en": "The SU-2 has two desktop instrument positions. Its sliding worktop and cable channel sit on one side of the chair, leaving the other side open.",
+          "specs": [
+            {
+              "k": "ظرفیت",
+              "v": "۲ دستگاه",
+              "k_en": "Capacity",
+              "v_en": "2 instruments"
+            },
+            {
+              "k": "سطح کار",
+              "v": "کشویی",
+              "k_en": "Work surface",
+              "v_en": "Sliding top"
+            },
+            {
+              "k": "کنترل",
+              "v": "پنل روی میز",
+              "k_en": "Control",
+              "v_en": "Desk panel"
+            },
+            {
+              "k": "چیدمان",
+              "v": "راست‌چین",
+              "k_en": "Layout",
+              "v_en": "Right-hand layout"
+            },
+            {
+              "k": "اقلام همراه",
+              "v": "چراغ مطالعه و کشو",
+              "k_en": "Included accessories",
+              "v_en": "Reading lamp and drawer"
+            }
+          ]
+        },
+        {
+          "fa": "صندلی چشم‌پزشکی",
+          "en": "Ophthalmic Chair",
+          "year": 2021,
+          "model": "SC-21",
+          "description": "صندلی SC-21 پشتی بلند و زیرپایی تاشو دارد. دسته‌های متحرک فضای دو طرف نشیمن را باز می‌کنند و کلیدهای تنظیم روی بدنه قرار گرفته‌اند.",
+          "description_en": "The SC-21 combines a tall backrest with a folding footrest. Pivoting armrests open up both sides of the seat, and the controls sit on the frame.",
+          "specs": [
+            {
+              "k": "پایه",
+              "v": "ستونی برقی",
+              "k_en": "Base",
+              "v_en": "Electric column"
+            },
+            {
+              "k": "روکش",
+              "v": "چرم مصنوعی",
+              "k_en": "Upholstery",
+              "v_en": "Synthetic leather"
+            },
+            {
+              "k": "تنظیمات",
+              "v": "ارتفاع و زاویهٔ پشتی",
+              "k_en": "Adjustments",
+              "v_en": "Seat height and back angle"
+            },
+            {
+              "k": "اقلام همراه",
+              "v": "زیرپایی و پشت‌سری",
+              "k_en": "Included accessories",
+              "v_en": "Footrest and headrest"
+            }
+          ]
+        }
+      ],
+      "aliases": [
+        "سدارو"
+      ],
+      "country_en": "Italy",
+      "summary_en": "Examination chairs and units for compact practices",
+      "long": [
+        "سدارو یونیت و صندلی را به‌صورت هماهنگ طراحی می‌کند. در انتخاب مدل، ابعاد اتاق و فضای حرکت بازوی یونیت اهمیت دارند."
+      ],
+      "long_en": [
+        "Sedaro designs examination units and chairs as a coordinated set. Room dimensions and clearance for the instrument arm guide model selection."
+      ]
+    },
+    {
+      "slug": "framelis",
+      "name": "Framelis",
+      "country": "ژاپن",
+      "category": "refraction",
+      "summary": "فریم‌های آزمایشی قابل تنظیم برای تست بینایی",
+      "products": [
+        {
+          "fa": "ست تریال فریم",
+          "en": "Trial Frame Set",
+          "year": 2020,
+          "model": "FT-38",
+          "description": "فریم FT-38 روی هر حلقه یک صفحهٔ مدرج مستقل دارد. دسته‌ها به داخل جمع می‌شوند و جعبهٔ باریک برای نگهداری در کشوی میز طراحی شده است.",
+          "description_en": "The FT-38 has an independent scale on each lens ring. Its arms fold into a slim case designed for a desk drawer.",
+          "specs": [
+            {
+              "k": "فریم",
+              "v": "فلزی تاشو",
+              "k_en": "Frame",
+              "v_en": "Folding metal frame"
+            },
+            {
+              "k": "ظرفیت",
+              "v": "۴ عدسی در هر سمت",
+              "k_en": "Capacity",
+              "v_en": "4 lenses per side"
+            },
+            {
+              "k": "تنظیمات",
+              "v": "پل بینی و طول دسته",
+              "k_en": "Adjustments",
+              "v_en": "Bridge and temple length"
+            },
+            {
+              "k": "محفظه حمل",
+              "v": "جعبهٔ باریک",
+              "k_en": "Carrying case",
+              "v_en": "Slim case"
+            }
+          ]
+        }
+      ],
+      "aliases": [
+        "فراملیس"
+      ],
+      "country_en": "Japan",
+      "summary_en": "Adjustable trial frames for refraction tests",
+      "long": [
+        "فراملیس فریم‌های آزمایشی را با امکان تنظیم دسته و پل بینی عرضه می‌کند. مجموعهٔ این برند برای استفاده در کنار جعبهٔ عدسی طراحی شده است."
+      ],
+      "long_en": [
+        "Framelis makes adjustable trial frames with movable temples and nose bridges for use with trial lens sets."
+      ]
+    },
+    {
+      "slug": "applira",
+      "name": "Applira",
+      "country": "اسپانیا",
+      "category": "tonometry",
+      "summary": "تونومترهای تماسی برای نصب روی اسلیت‌لمپ",
+      "products": [
+        {
+          "fa": "اپلنیشن تونومتر",
+          "en": "Applanation Tonometer",
+          "year": 2019,
+          "model": "AP-10",
+          "description": "تونومتر AP-10 از یک بازوی مکانیکی و صفحهٔ مدرج تشکیل شده و به پایهٔ اسلیت‌لمپ متصل می‌شود. در جعبه، محل جداگانه‌ای برای رابط نصب و منشور وجود دارد.",
+          "description_en": "The AP-10 has a mechanical arm and a graduated dial on a slit lamp mount. The case has separate compartments for the adapter and prism.",
+          "specs": [
+            {
+              "k": "طراحی",
+              "v": "بازویی",
+              "k_en": "Design",
+              "v_en": "Arm-mounted"
+            },
+            {
+              "k": "روش",
+              "v": "اپلنیشن",
+              "k_en": "Method",
+              "v_en": "Applanation"
+            },
+            {
+              "k": "نمایشگر",
+              "v": "صفحهٔ مدرج مکانیکی",
+              "k_en": "Display",
+              "v_en": "Mechanical dial"
+            },
+            {
+              "k": "نحوه نصب",
+              "v": "پایهٔ اسلیت‌لمپ",
+              "k_en": "Mounting",
+              "v_en": "Slit lamp base"
+            },
+            {
+              "k": "اقلام همراه",
+              "v": "منشور و رابط نصب",
+              "k_en": "Included accessories",
+              "v_en": "Prism and mount adapter"
+            }
+          ]
+        }
+      ],
+      "aliases": [
+        "اپلیرا"
+      ],
+      "country_en": "Spain",
+      "summary_en": "Applanation tonometers for slit lamps",
+      "long": [
+        "اپلیرا بر طراحی تونومترهای قابل نصب روی اسلیت‌لمپ تمرکز دارد. برای انتخاب پایهٔ مناسب، مدل اسلیت‌لمپ مطب را در نظر بگیرید."
+      ],
+      "long_en": [
+        "Applira specialises in slit lamp mounted tonometers. The existing slit lamp model determines the choice of mount."
+      ]
+    },
+    {
+      "slug": "tensavo",
+      "name": "Tensavo",
+      "country": "آلمان",
+      "category": "tonometry",
+      "summary": "تونومترهای قابل حمل برای معاینه در محل",
+      "products": [
+        {
+          "fa": "تونومتر پرتابل",
+          "en": "Transpalpebral Scleral Tonometer",
+          "year": 2024,
+          "model": "TS-14",
+          "description": "این تونومتر قلمی، نمایشگر کوچکی روی بدنه دارد. آخرین مقادیر در حافظهٔ داخلی نگهداری می‌شوند و کیف دستگاه جای جداگانه‌ای برای باتری یدک دارد.",
+          "description_en": "This pen-shaped tonometer carries a small display on its housing. Recent readings are kept in local memory, and the case provides a spare battery slot.",
+          "specs": [
+            {
+              "k": "طراحی",
+              "v": "دستی قلمی",
+              "k_en": "Design",
+              "v_en": "Handheld pen"
+            },
+            {
+              "k": "روش",
+              "v": "ترانس‌پلپبرال",
+              "k_en": "Method",
+              "v_en": "Transpalpebral"
+            },
+            {
+              "k": "نمایشگر",
+              "v": "ال‌سی‌دی تک‌رنگ",
+              "k_en": "Display",
+              "v_en": "Monochrome LCD"
+            },
+            {
+              "k": "ثبت اطلاعات",
+              "v": "۲۰ رکورد",
+              "k_en": "Record storage",
+              "v_en": "20 records"
+            },
+            {
+              "k": "منبع تغذیه",
+              "v": "دو باتری نیم‌قلمی",
+              "k_en": "Power supply",
+              "v_en": "2 AAA batteries"
+            }
+          ]
+        }
+      ],
+      "aliases": [
+        "تنساوو"
+      ],
+      "country_en": "Germany",
+      "summary_en": "Portable tonometers for on-site examinations",
+      "long": [
+        "تنساوو دستگاه‌های کوچک دستی را برای مراکزی طراحی می‌کند که تجهیزاتشان را بین اتاق‌ها جابه‌جا می‌کنند. مدل این مجموعه به میز ثابت نیاز ندارد."
+      ],
+      "long_en": [
+        "Tensavo designs compact handheld devices for clinics that move equipment between rooms. This model works without a dedicated table."
+      ]
+    },
+    {
+      "slug": "echovian",
+      "name": "Echovian",
+      "country": "لهستان",
+      "category": "diagnostics",
+      "summary": "اسکنرهای فراصوت برای بیومتری چشم",
+      "products": [
+        {
+          "fa": "اسکنر آلتراسونیک بیومتریک",
+          "en": "Ultrasonic Biometric Scanner",
+          "model": "EV-60",
+          "specs": [
+            {
+              "k": "فرکانس A-Scan",
+              "v": "۱۲ مگاهرتز",
+              "k_en": "A-scan frequency",
+              "v_en": "12 MHz"
+            },
+            {
+              "k": "فرکانس B-Scan",
+              "v": "۱۲ و ۱۵ مگاهرتز",
+              "k_en": "B-scan frequency",
+              "v_en": "12 and 15 MHz"
+            },
+            {
+              "k": "زاویه اسکن",
+              "v": "۵۵ درجه",
+              "k_en": "Scan angle",
+              "v_en": "55°"
+            },
+            {
+              "k": "محدوده اسکن",
+              "v": "۲۰ تا ۶۰ میلی‌متر",
+              "k_en": "Scan range",
+              "v_en": "20 – 60 mm"
+            },
+            {
+              "k": "تفکیک محوری",
+              "v": "۰٫۱۲ میلی‌متر",
+              "k_en": "Axial resolution",
+              "v_en": "0.12 mm"
+            },
+            {
+              "k": "تفکیک جانبی",
+              "v": "۰٫۳ میلی‌متر",
+              "k_en": "Lateral resolution",
+              "v_en": "0.3 mm"
+            },
+            {
+              "k": "سطوح خاکستری",
+              "v": "۲۵۶ سطح",
+              "k_en": "Grey levels",
+              "v_en": "256 levels"
+            },
+            {
+              "k": "پکی‌متری",
+              "v": "اندازه‌گیری ضخامت قرنیه",
+              "k_en": "Pachymetry",
+              "v_en": "Corneal thickness measurement"
+            }
+          ],
+          "year": 2021,
+          "description": "ایستگاه EV-60 نماهای A و B را در یک محیط نرم‌افزاری کنار هم قرار می‌دهد. هر مجموعهٔ تصویر همراه با تاریخ و شناسهٔ پرونده در بایگانی محلی ذخیره می‌شود.",
+          "description_en": "The EV-60 workstation places A-scan and B-scan views in one interface. Each image series is archived locally with a date and record identifier."
+        }
+      ],
+      "aliases": [
+        "اکوویان"
+      ],
+      "country_en": "Poland",
+      "summary_en": "Ultrasound scanners for ocular biometry",
+      "long": [
+        "اکوویان کنسول و پروب‌های بیومتری را در قالب یک مجموعه عرضه می‌کند. در صفحهٔ اسکنر، امکانات ثبت و نمایش داده‌ها را ببینید."
+      ],
+      "long_en": [
+        "Echovian combines a console and biometry probes in a single set. The scanner page describes data capture and display options."
+      ]
+    },
+    {
+      "slug": "univelo",
+      "name": "Univelo",
+      "country": "کره جنوبی",
+      "category": "units",
+      "summary": "میزهای تجهیزات، یونیت و صندلی پزشک",
+      "products": [
+        {
+          "fa": "یونیت چشم‌پزشکی",
+          "en": "Ophthalmic Unit",
+          "year": 2025,
+          "model": "UU-3",
+          "description": "صفحهٔ گردان UU-3 سه جایگاه مجزا دارد و روی یک ستون مرکزی می‌چرخد. کشوی زیر صفحه به چند بخش کوچک برای نگهداری عدسی و لوازم جانبی تقسیم شده است.",
+          "description_en": "The UU-3 has three instrument positions on a rotating central column. A divided drawer beneath the worktop holds lenses and small accessories.",
+          "specs": [
+            {
+              "k": "ظرفیت",
+              "v": "۳ دستگاه",
+              "k_en": "Capacity",
+              "v_en": "3 instruments"
+            },
+            {
+              "k": "سطح کار",
+              "v": "صفحهٔ گردان",
+              "k_en": "Work surface",
+              "v_en": "Rotating top"
+            },
+            {
+              "k": "کنترل",
+              "v": "پنل لمسی",
+              "k_en": "Control",
+              "v_en": "Touch panel"
+            },
+            {
+              "k": "چیدمان",
+              "v": "قابل سفارش برای هر دو سمت",
+              "k_en": "Layout",
+              "v_en": "Left or right configuration"
+            },
+            {
+              "k": "اقلام همراه",
+              "v": "چراغ و کشوی تقسیم‌بندی‌شده",
+              "k_en": "Included accessories",
+              "v_en": "Lamp and divided drawer"
+            }
+          ]
+        },
+        {
+          "fa": "صندلی پزشک",
+          "en": "Doctor Chair",
+          "year": 2022,
+          "model": "UC-5",
+          "description": "نشیمن گرد UC-5 روی یک پایهٔ پنج‌پر قرار دارد. پشتی کوتاه و حلقهٔ زیرپایی فضای اطراف دسته‌های دستگاه را باز می‌گذارند.",
+          "description_en": "The UC-5 has a round seat on a five-star base. A low backrest and foot ring leave space around the instrument controls.",
+          "specs": [
+            {
+              "k": "پایه",
+              "v": "پنج‌پر آلومینیومی",
+              "k_en": "Base",
+              "v_en": "Five-star aluminium"
+            },
+            {
+              "k": "ارتفاع",
+              "v": "۴۶ تا ۶۲ سانتی‌متر",
+              "k_en": "Height",
+              "v_en": "46–62 cm"
+            },
+            {
+              "k": "روکش",
+              "v": "چرم مصنوعی",
+              "k_en": "Upholstery",
+              "v_en": "Synthetic leather"
+            },
+            {
+              "k": "چرخ‌ها",
+              "v": "۵ چرخ دوبل",
+              "k_en": "Casters",
+              "v_en": "5 twin casters"
+            },
+            {
+              "k": "تنظیمات",
+              "v": "ارتفاع و پشتی",
+              "k_en": "Adjustments",
+              "v_en": "Seat and backrest height"
+            }
+          ]
+        },
+        {
+          "fa": "میز تجهیزات",
+          "en": "Instrument Table",
+          "year": 2024,
+          "model": "UT-80",
+          "description": "میز UT-80 یک صفحهٔ یک‌تکه و یک ستون برقی دارد. خروجی کابل کنار لبهٔ پشتی و چرخ‌های قفل‌دار، جابه‌جایی میز بین اتاق‌ها را ساده می‌کنند.",
+          "description_en": "The UT-80 combines a one-piece worktop with a powered column. A rear cable outlet and locking casters simplify moving the table between rooms.",
+          "specs": [
+            {
+              "k": "سطح کار",
+              "v": "۸۰ در ۴۵ سانتی‌متر",
+              "k_en": "Work surface",
+              "v_en": "80 × 45 cm"
+            },
+            {
+              "k": "ارتفاع",
+              "v": "۶۵ تا ۹۰ سانتی‌متر",
+              "k_en": "Height",
+              "v_en": "65–90 cm"
+            },
+            {
+              "k": "پایه",
+              "v": "ستون برقی",
+              "k_en": "Base",
+              "v_en": "Powered column"
+            },
+            {
+              "k": "چرخ‌ها",
+              "v": "۴ چرخ قفل‌دار",
+              "k_en": "Casters",
+              "v_en": "4 locking casters"
+            },
+            {
+              "k": "کنترل",
+              "v": "کلید لبهٔ میز",
+              "k_en": "Control",
+              "v_en": "Edge-mounted switch"
+            }
+          ]
+        }
+      ],
+      "aliases": [
+        "یونی‌ولو"
+      ],
+      "country_en": "South Korea",
+      "summary_en": "Instrument tables, examination units and stools",
+      "long": [
+        "یونی‌ولو میز دستگاه، صندلی پزشک و یونیت را برای چیدمان یک اتاق کامل عرضه می‌کند. هر قطعه را می‌توان جداگانه هم انتخاب کرد."
+      ],
+      "long_en": [
+        "Univelo supplies tables, stools and units for a complete examination room. Each piece is also available individually."
+      ]
+    },
+    {
+      "slug": "modessa",
+      "name": "Modessa",
+      "country": "لهستان",
+      "category": "units",
+      "summary": "مبلمان مطب و تخت‌های جراحی چشم",
+      "products": [
+        {
+          "fa": "تخت جراحی",
+          "en": "Surgical Bed",
+          "year": 2023,
+          "model": "MB-3",
+          "description": "تخت MB-3 سطحی سه‌تکه با بخش مجزای سر دارد. کنترل دستی در محفظهٔ کنار تخت قرار می‌گیرد و چرخ‌ها از یک پدال مرکزی فرمان می‌گیرند.",
+          "description_en": "The MB-3 has a three-section platform with a separate head section. A side pocket stores the hand controller, and the wheels share a central brake.",
+          "specs": [
+            {
+              "k": "طراحی",
+              "v": "سه‌تکه",
+              "k_en": "Design",
+              "v_en": "Three-section platform"
+            },
+            {
+              "k": "کنترل",
+              "v": "کنترل دستی سیم‌دار",
+              "k_en": "Control",
+              "v_en": "Wired handset"
+            },
+            {
+              "k": "روکش",
+              "v": "پلی‌یورتان",
+              "k_en": "Upholstery",
+              "v_en": "Polyurethane"
+            },
+            {
+              "k": "چرخ‌ها",
+              "v": "ترمز مرکزی",
+              "k_en": "Casters",
+              "v_en": "Central braking"
+            },
+            {
+              "k": "عرض",
+              "v": "۶۲ سانتی‌متر",
+              "k_en": "Width",
+              "v_en": "62 cm"
+            }
+          ]
+        },
+        {
+          "fa": "یونیت چشم‌پزشکی",
+          "en": "Ophthalmic Unit",
+          "year": 2026,
+          "model": "MU-26",
+          "description": "در MU-26 دو سطح کار مستقل در دو ارتفاع قرار می‌گیرند. بازوی جانبی نمایشگر و محفظهٔ کابل در پشت یونیت، فضای میز اصلی را برای دستگاه‌ها نگه می‌دارند.",
+          "description_en": "The MU-26 places two worktops at independent heights. A monitor arm and rear cable compartment leave the main desk clear for instruments.",
+          "specs": [
+            {
+              "k": "ظرفیت",
+              "v": "۲ دستگاه",
+              "k_en": "Capacity",
+              "v_en": "2 instruments"
+            },
+            {
+              "k": "سطح کار",
+              "v": "دو صفحهٔ مستقل",
+              "k_en": "Work surface",
+              "v_en": "Two independent tops"
+            },
+            {
+              "k": "کنترل",
+              "v": "پنل لمسی و پدال",
+              "k_en": "Control",
+              "v_en": "Touch panel and pedal"
+            },
+            {
+              "k": "چیدمان",
+              "v": "دوطرفه",
+              "k_en": "Layout",
+              "v_en": "Reversible layout"
+            },
+            {
+              "k": "اقلام همراه",
+              "v": "بازوی نمایشگر",
+              "k_en": "Included accessories",
+              "v_en": "Monitor arm"
+            }
+          ]
+        },
+        {
+          "fa": "میز پزشک",
+          "en": "Doctor Table",
+          "year": 2021,
+          "model": "MD-12",
+          "description": "در این میز، کشوها زیر یک سمت صفحه جمع شده‌اند و سمت دیگر فضای آزاد برای صندلی دارد. مسیر کابل پشت صفحه برای اتصال نمایشگر و رایانه در نظر گرفته شده است.",
+          "description_en": "The MD-12 keeps its drawers to one side to leave room for a chair. A rear channel routes cables for the monitor and computer.",
+          "specs": [
+            {
+              "k": "سطح کار",
+              "v": "۱۲۰ در ۶۰ سانتی‌متر",
+              "k_en": "Work surface",
+              "v_en": "120 × 60 cm"
+            },
+            {
+              "k": "ارتفاع",
+              "v": "۷۵ سانتی‌متر",
+              "k_en": "Height",
+              "v_en": "75 cm"
+            },
+            {
+              "k": "پایه",
+              "v": "فلزی ثابت",
+              "k_en": "Base",
+              "v_en": "Fixed metal frame"
+            },
+            {
+              "k": "ظرفیت",
+              "v": "۳ کشو",
+              "k_en": "Capacity",
+              "v_en": "3 drawers"
+            },
+            {
+              "k": "پوشش",
+              "v": "لمینت مات",
+              "k_en": "Finish",
+              "v_en": "Matte laminate"
+            }
+          ]
+        },
+        {
+          "fa": "صندلی پزشک",
+          "en": "Doctor Chair",
+          "year": 2024,
+          "model": "MC-24",
+          "description": "مدل MC-24 پشتی قوس‌دار و نشیمن زینی دارد. اهرم تنظیم زیر نشیمن پنهان شده و پایهٔ باریک برای قرار گرفتن زیر میز یونیت طراحی شده است.",
+          "description_en": "The MC-24 has a curved back and saddle seat. An adjustment lever sits below the seat, and the slim base fits under a unit table.",
+          "specs": [
+            {
+              "k": "پایه",
+              "v": "پنج‌پر فولادی",
+              "k_en": "Base",
+              "v_en": "Five-star steel"
+            },
+            {
+              "k": "ارتفاع",
+              "v": "۴۸ تا ۶۶ سانتی‌متر",
+              "k_en": "Height",
+              "v_en": "48–66 cm"
+            },
+            {
+              "k": "روکش",
+              "v": "پلی‌یورتان",
+              "k_en": "Upholstery",
+              "v_en": "Polyurethane"
+            },
+            {
+              "k": "چرخ‌ها",
+              "v": "۵ چرخ نرم",
+              "k_en": "Casters",
+              "v_en": "5 soft casters"
+            },
+            {
+              "k": "تنظیمات",
+              "v": "ارتفاع و شیب نشیمن",
+              "k_en": "Adjustments",
+              "v_en": "Seat height and tilt"
+            }
+          ]
+        }
+      ],
+      "aliases": [
+        "مودسا"
+      ],
+      "country_en": "Poland",
+      "summary_en": "Practice furniture and ophthalmic operating tables",
+      "long": [
+        "مودسا مبلمان اتاق معاینه و اتاق عمل را در دو گروه عرضه می‌کند. مدل‌های زیر از میز و صندلی پزشک تا تخت جراحی را پوشش می‌دهند."
+      ],
+      "long_en": [
+        "Modessa groups its furniture by examination room and operating theatre. The range runs from tables and stools to surgical beds."
+      ]
+    },
+    {
+      "slug": "perivex",
+      "name": "Perivex",
+      "country": "چین",
+      "category": "diagnostics",
+      "summary": "دستگاه‌های سنجش میدان دید و اسلیت‌لمپ‌های تصویربرداری",
+      "products": [
+        {
+          "fa": "پریمتر",
+          "en": "Visual Field Analyzer",
+          "year": 2023,
+          "model": "PV-32",
+          "description": "در پریمتر PV-32 نقشهٔ میدان دید و نمودارهای هر نوبت در یک صفحه جمع می‌شوند. آرشیو نرم‌افزار امکان مرور گزارش‌های قبلی را به ترتیب تاریخ فراهم می‌کند.",
+          "description_en": "The PV-32 groups a visual field map and session plots on one page. Its archive lists earlier reports in date order.",
+          "specs": [
+            {
+              "k": "طراحی",
+              "v": "رومیزی با گنبد ثابت",
+              "k_en": "Design",
+              "v_en": "Tabletop with fixed bowl"
+            },
+            {
+              "k": "منبع نور",
+              "v": "آرایهٔ ال‌ای‌دی",
+              "k_en": "Light source",
+              "v_en": "LED array"
+            },
+            {
+              "k": "نمایشگر",
+              "v": "لمسی ۱۲ اینچی",
+              "k_en": "Display",
+              "v_en": "12-inch touchscreen"
+            },
+            {
+              "k": "خروجی گزارش",
+              "v": "PDF و چاپ",
+              "k_en": "Report formats",
+              "v_en": "PDF and print"
+            },
+            {
+              "k": "اتصال",
+              "v": "USB و شبکه",
+              "k_en": "Connectivity",
+              "v_en": "USB and Ethernet"
+            }
+          ]
+        },
+        {
+          "fa": "فتو اسلیت لمپ",
+          "en": "Photo Slit Lamp",
+          "year": 2025,
+          "model": "PV-50",
+          "description": "دوربین داخلی PV-50 تصویر اسلیت‌لمپ را به نمایشگر رایانه منتقل می‌کند. فایل عکس و ویدئو با شناسهٔ مشترک در یک پوشه ذخیره می‌شوند تا مرور یک نوبت آسان باشد.",
+          "description_en": "The PV-50 sends its integrated camera feed to a computer monitor. Still images and video share a record identifier and folder for each session.",
+          "specs": [
+            {
+              "k": "طراحی",
+              "v": "رومیزی",
+              "k_en": "Design",
+              "v_en": "Tabletop"
+            },
+            {
+              "k": "بزرگ‌نمایی",
+              "v": "۶، ۱۰، ۱۶، ۲۵ و ۴۰ برابر",
+              "k_en": "Magnification",
+              "v_en": "6×, 10×, 16×, 25× and 40×"
+            },
+            {
+              "k": "منبع نور",
+              "v": "ال‌ای‌دی سفید",
+              "k_en": "Light source",
+              "v_en": "White LED"
+            },
+            {
+              "k": "ثبت تصویر",
+              "v": "دوربین داخلی ۱۲ مگاپیکسلی",
+              "k_en": "Image capture",
+              "v_en": "Integrated 12 MP camera"
+            },
+            {
+              "k": "اتصال",
+              "v": "USB 3.0",
+              "k_en": "Connectivity",
+              "v_en": "USB 3.0"
+            }
+          ]
+        },
+        {
+          "fa": "اسلیت لمپ",
+          "en": "Slit Lamp",
+          "year": 2022,
+          "model": "PV-16",
+          "description": "در PV-16 دو بزرگ‌نمایی روی یک گردونهٔ مکانیکی قرار دارند. میکروسکوپ دوچشمی و بازوی نور روی پایهٔ مشترک نصب شده‌اند و میز جداگانه قابل انتخاب است.",
+          "description_en": "The PV-16 has two magnifications on a mechanical drum. Its binocular microscope and illumination arm share one base, with a choice of instrument tables.",
+          "specs": [
+            {
+              "k": "طراحی",
+              "v": "رومیزی",
+              "k_en": "Design",
+              "v_en": "Tabletop"
+            },
+            {
+              "k": "بزرگ‌نمایی",
+              "v": "۱۰ و ۱۶ برابر",
+              "k_en": "Magnification",
+              "v_en": "10× and 16×"
+            },
+            {
+              "k": "منبع نور",
+              "v": "ال‌ای‌دی سفید",
+              "k_en": "Light source",
+              "v_en": "White LED"
+            },
+            {
+              "k": "چشمی",
+              "v": "دوچشمی",
+              "k_en": "Eyepiece",
+              "v_en": "Binocular"
+            },
+            {
+              "k": "ثبت تصویر",
+              "v": "بدون دوربین داخلی",
+              "k_en": "Image capture",
+              "v_en": "No built-in camera"
+            }
+          ]
+        },
+        {
+          "fa": "اسلیت لمپ پرتابل",
+          "en": "Hand-Held Slit Lamp",
+          "year": 2026,
+          "model": "PV-H2",
+          "description": "در نسخهٔ دستی، منبع نور و باتری داخل دسته قرار گرفته‌اند. پایهٔ شارژ جای دستگاه را روی میز مشخص می‌کند و کیف سخت برای جابه‌جایی بین اتاق‌ها همراه آن است.",
+          "description_en": "The hand grip houses the light source and battery. A charging cradle holds the unit on the desk, and a hard case is included for transport.",
+          "specs": [
+            {
+              "k": "طراحی",
+              "v": "دستی",
+              "k_en": "Design",
+              "v_en": "Handheld"
+            },
+            {
+              "k": "بزرگ‌نمایی",
+              "v": "۱۰ برابر",
+              "k_en": "Magnification",
+              "v_en": "10×"
+            },
+            {
+              "k": "منبع نور",
+              "v": "ال‌ای‌دی سفید",
+              "k_en": "Light source",
+              "v_en": "White LED"
+            },
+            {
+              "k": "وزن",
+              "v": "۴۲۰ گرم",
+              "k_en": "Weight",
+              "v_en": "420 g"
+            },
+            {
+              "k": "منبع تغذیه",
+              "v": "باتری شارژی",
+              "k_en": "Power supply",
+              "v_en": "Rechargeable battery"
+            },
+            {
+              "k": "اقلام همراه",
+              "v": "کیف و پایهٔ شارژ",
+              "k_en": "Included accessories",
+              "v_en": "Case and charging dock"
+            }
+          ]
+        }
+      ],
+      "aliases": [
+        "پریوکس"
+      ],
+      "country_en": "China",
+      "summary_en": "Visual field analyzers and imaging slit lamps",
+      "long": [
+        "پریوکس در کنار پریمتر، سه مدل اسلیت‌لمپ دارد. نسخه‌های رومیزی، دوربین‌دار و قابل حمل را بر اساس فضای کار و نیاز به ثبت عکس مقایسه کنید."
+      ],
+      "long_en": [
+        "Perivex offers a perimeter and three slit lamps. Compare desktop, imaging and portable models by workspace and photography needs."
+      ]
+    },
+    {
+      "slug": "lentaro",
+      "name": "Lentaro",
+      "country": "چین",
+      "category": "refraction",
+      "summary": "لنزومترهای دیجیتال برای بررسی عدسی عینک",
+      "products": [
+        {
+          "fa": "لنزومتر دیجیتال",
+          "en": "Auto Lensmeter",
+          "year": 2024,
+          "model": "LT-22",
+          "description": "لنزومتر LT-22 جایگاه عدسی را کنار نمایشگر زاویه‌دار قرار می‌دهد. مشخصات عدسی‌های راست و چپ به‌صورت جفت در حافظه ثبت و روی یک برگه چاپ می‌شوند.",
+          "description_en": "The LT-22 positions its lens holder beside a tilting display. It stores left and right lens records as a pair and prints them on one slip.",
+          "specs": [
+            {
+              "k": "طراحی",
+              "v": "رومیزی",
+              "k_en": "Design",
+              "v_en": "Tabletop"
+            },
+            {
+              "k": "نمایشگر",
+              "v": "لمسی ۵ اینچی",
+              "k_en": "Display",
+              "v_en": "5-inch touchscreen"
+            },
+            {
+              "k": "نگهدارنده",
+              "v": "کشویی با خط‌کش",
+              "k_en": "Holder",
+              "v_en": "Sliding guide with ruler"
+            },
+            {
+              "k": "خروجی گزارش",
+              "v": "چاپگر حرارتی",
+              "k_en": "Report formats",
+              "v_en": "Thermal printer"
+            },
+            {
+              "k": "اتصال",
+              "v": "USB",
+              "k_en": "Connectivity",
+              "v_en": "USB"
+            }
+          ]
+        }
+      ],
+      "aliases": [
+        "لنتارو"
+      ],
+      "country_en": "China",
+      "summary_en": "Digital lensmeters for spectacle lenses",
+      "long": [
+        "لنتارو لنزومتر را برای میز کار عینک‌سازی طراحی می‌کند. نمایشگر و محل قرارگیری عدسی در بخش جلویی دستگاه قرار دارند."
+      ],
+      "long_en": [
+        "Lentaro designs lensmeters for optical workbenches, with the display and lens holder at the front of the instrument."
+      ]
+    },
+    {
+      "slug": "trivona",
+      "name": "Trivona",
+      "country": "چین",
+      "category": "refraction",
+      "summary": "جعبهٔ عدسی آزمایشی، فریم و لوازم جانبی رفرکشن",
+      "products": [
+        {
+          "fa": "ست تریال لنز",
+          "en": "Trial Lens Set",
+          "year": 2019,
+          "model": "TL-68",
+          "description": "عدسی‌های این ست به تفکیک نوع و قدرت در ردیف‌های رنگی چیده شده‌اند. برچسب هر خانه روی سینی درج شده و فریم آزمایشی در بخش میانی کیف قرار می‌گیرد.",
+          "description_en": "Colour-coded rows group the lenses by type and power. Each tray slot is labelled, with a central compartment for the trial frame.",
+          "specs": [
+            {
+              "k": "ظرفیت",
+              "v": "۱۶۸ قطعه",
+              "k_en": "Capacity",
+              "v_en": "168 pieces"
+            },
+            {
+              "k": "جنس عدسی",
+              "v": "شیشهٔ اپتیکی",
+              "k_en": "Lens material",
+              "v_en": "Optical glass"
+            },
+            {
+              "k": "نگهدارنده",
+              "v": "حلقهٔ رنگی",
+              "k_en": "Holder",
+              "v_en": "Colour-coded ring"
+            },
+            {
+              "k": "محفظه حمل",
+              "v": "کیف آلومینیومی",
+              "k_en": "Carrying case",
+              "v_en": "Aluminium case"
+            },
+            {
+              "k": "اقلام همراه",
+              "v": "فریم آزمایشی",
+              "k_en": "Included accessories",
+              "v_en": "Trial frame"
+            }
+          ]
+        },
+        {
+          "fa": "ست تریال فریم",
+          "en": "Trial Frame Set",
+          "year": 2023,
+          "model": "TF-32",
+          "description": "فریم TF-32 با حلقه‌های سبک و پل بینی متحرک ساخته شده است. رنگ متفاوت حلقه‌ها و علامت‌های برجستهٔ روی دسته، تشخیص دو طرف فریم را آسان می‌کنند.",
+          "description_en": "The TF-32 has lightweight rings and a movable bridge. Contrasting ring colours and raised markings distinguish the two sides of the frame.",
+          "specs": [
+            {
+              "k": "فریم",
+              "v": "پلیمر سبک",
+              "k_en": "Frame",
+              "v_en": "Lightweight polymer"
+            },
+            {
+              "k": "ظرفیت",
+              "v": "۳ عدسی در هر سمت",
+              "k_en": "Capacity",
+              "v_en": "3 lenses per side"
+            },
+            {
+              "k": "تنظیمات",
+              "v": "پل بینی و فاصلهٔ حلقه‌ها",
+              "k_en": "Adjustments",
+              "v_en": "Bridge and ring spacing"
+            },
+            {
+              "k": "محفظه حمل",
+              "v": "کیف زیپی",
+              "k_en": "Carrying case",
+              "v_en": "Zipped pouch"
+            }
+          ]
+        },
+        {
+          "fa": "لوازم جانبی",
+          "en": "Accessories",
+          "year": 2021,
+          "model": "TA-6",
+          "description": "این مجموعه ابزارهای کوچک اتاق بینایی‌سنجی را در یک سینی تقسیم‌بندی‌شده گرد هم می‌آورد. شیارهای جداگانه برای خط‌کش، پوشاننده و کارت‌های نزدیک در نظر گرفته شده‌اند.",
+          "description_en": "A divided tray groups small optometry accessories in one place. The ruler, occluders and near cards have dedicated slots.",
+          "specs": [
+            {
+              "k": "محتویات",
+              "v": "خط‌کش، پوشاننده و کارت نزدیک",
+              "k_en": "Contents",
+              "v_en": "Ruler, occluders and near cards"
+            },
+            {
+              "k": "ظرفیت",
+              "v": "۶ قطعه",
+              "k_en": "Capacity",
+              "v_en": "6 pieces"
+            },
+            {
+              "k": "چیدمان",
+              "v": "سینی با جداکننده",
+              "k_en": "Layout",
+              "v_en": "Divided tray"
+            },
+            {
+              "k": "محفظه حمل",
+              "v": "جعبهٔ درب‌دار",
+              "k_en": "Carrying case",
+              "v_en": "Lidded case"
+            }
+          ]
+        }
+      ],
+      "aliases": [
+        "تریوونا"
+      ],
+      "country_en": "China",
+      "summary_en": "Trial lens sets, frames and refraction accessories",
+      "long": [
+        "تریوونا عدسی‌های آزمایشی، فریم و قطعات جانبی را به‌صورت جداگانه عرضه می‌کند تا مطب بتواند بخش‌های موردنیاز ست خود را تکمیل کند."
+      ],
+      "long_en": [
+        "Trivona supplies trial lenses, frames and accessories separately so practices can complete an existing set."
+      ]
+    },
+    {
+      "slug": "kidora",
+      "name": "Kidora",
+      "country": "ترکیه",
+      "category": "refraction",
+      "summary": "عینک‌های هوشمند ویژهٔ کودکان",
+      "products": [
+        {
+          "fa": "عینک تنبلی چشم کودکان",
+          "en": "Smart Glasses for Amblyopia",
+          "year": 2025,
+          "model": "KD-5",
+          "description": "فریم کودک KD-5 دسته‌های انعطاف‌پذیر و بند قابل تنظیم دارد. نشانگر شارژ روی دسته قرار گرفته و در جعبه، جای کابل از محفظهٔ عینک جداست.",
+          "description_en": "The child-size KD-5 frame has flexible temples and an adjustable strap. A charge indicator is built into the temple, with a separate cable compartment in the case.",
+          "specs": [
+            {
+              "k": "فریم",
+              "v": "پلیمر انعطاف‌پذیر",
+              "k_en": "Frame",
+              "v_en": "Flexible polymer"
+            },
+            {
+              "k": "منبع تغذیه",
+              "v": "باتری شارژی",
+              "k_en": "Power supply",
+              "v_en": "Rechargeable battery"
+            },
+            {
+              "k": "اتصال",
+              "v": "USB-C",
+              "k_en": "Connectivity",
+              "v_en": "USB-C"
+            },
+            {
+              "k": "اقلام همراه",
+              "v": "بند، کابل و جعبه",
+              "k_en": "Included accessories",
+              "v_en": "Strap, cable and case"
+            },
+            {
+              "k": "رنگ",
+              "v": "آبی و بنفش",
+              "k_en": "Colour",
+              "v_en": "Blue and violet"
+            }
+          ]
+        }
+      ],
+      "aliases": [
+        "کیدورا"
+      ],
+      "country_en": "Türkiye",
+      "summary_en": "Smart eyewear designed for children",
+      "long": [
+        "کیدورا روی طراحی فریم‌های سبک برای کودکان تمرکز دارد. اندازهٔ فریم و امکان تنظیم دسته‌ها از ویژگی‌های این مجموعه‌اند."
+      ],
+      "long_en": [
+        "Kidora focuses on lightweight frames for children, with a choice of frame sizes and adjustable temples."
+      ]
+    },
+    {
+      "slug": "axivue",
+      "name": "Axivue",
+      "country": "ژاپن",
+      "country_en": "Japan",
+      "category": "diagnostics",
+      "summary": "اسکنرهای مقطع‌نگاری برای تصویربرداری از چشم",
+      "summary_en": "Optical coherence tomography scanners",
+      "aliases": [
+        "اکسی‌ویو"
+      ],
+      "products": [
+        {
+          "fa": "اسکنر مقطع‌نگاری چشم",
+          "en": "OCT Scanner",
+          "model": "AX-1",
+          "year": 2026,
+          "description": "اسکنر AX-1 تصویر مقطعی و نمای کلی اسکن را در دو پنجره کنار هم نشان می‌دهد. نمایشگر دوم می‌تواند فقط تصویر را نمایش دهد و فهرست پرونده‌ها روی ایستگاه اصلی باقی بماند.",
+          "description_en": "The AX-1 shows the cross-section beside an overview of the scan. A second monitor can display the image while the record list stays on the main workstation.",
+          "specs": [
+            {
+              "k": "طراحی",
+              "v": "رومیزی با ایستگاه کاری",
+              "k_en": "Design",
+              "v_en": "Desktop with workstation"
+            },
+            {
+              "k": "روش",
+              "v": "مقطع‌نگاری همدوسی نوری",
+              "k_en": "Method",
+              "v_en": "Optical coherence tomography"
+            },
+            {
+              "k": "نمایشگر",
+              "v": "۲۴ اینچی",
+              "k_en": "Display",
+              "v_en": "24-inch display"
+            },
+            {
+              "k": "خروجی گزارش",
+              "v": "PDF و TIFF",
+              "k_en": "Report formats",
+              "v_en": "PDF and TIFF"
+            },
+            {
+              "k": "اتصال",
+              "v": "شبکه و USB",
+              "k_en": "Connectivity",
+              "v_en": "Ethernet and USB"
+            }
+          ]
+        }
+      ],
+      "long": [
+        "اکسی‌ویو اسکنر OCT را همراه با نرم‌افزار مرور تصاویر عرضه می‌کند. ایستگاه تصویربرداری و رایانهٔ بررسی نتایج می‌توانند در دو فضای جدا قرار بگیرند."
+      ],
+      "long_en": [
+        "Axivue pairs its OCT scanner with image review software so the capture station and review computer can be located in separate rooms."
+      ]
+    },
+    {
+      "slug": "ceralix",
+      "name": "Ceralix",
+      "country": "کره جنوبی",
+      "country_en": "South Korea",
+      "category": "refraction",
+      "summary": "رفرکتومترهای ترکیبی با نقشه‌برداری قرنیه",
+      "summary_en": "Combined refractors and corneal topographers",
+      "aliases": [
+        "سرالیکس"
+      ],
+      "products": [
+        {
+          "fa": "اتورفرکتومتر و توپوگراف قرنیه",
+          "en": "Auto Refractor",
+          "model": "CX-7",
+          "year": 2025,
+          "description": "مدل CX-7 نقشهٔ رنگی قرنیه و جدول رفرکشن را در یک پرونده جمع می‌کند. پنل چرخان در دو طرف میز دیده می‌شود و گزارش‌ها به‌صورت فایل یا چاپی در دسترس‌اند.",
+          "description_en": "The CX-7 groups a colour corneal map and refraction table in a single record. Its swivel panel faces either side of the table, with digital and printed reports available.",
+          "specs": [
+            {
+              "k": "طراحی",
+              "v": "رومیزی",
+              "k_en": "Design",
+              "v_en": "Tabletop"
+            },
+            {
+              "k": "نمایشگر",
+              "v": "لمسی چرخان ۸ اینچی",
+              "k_en": "Display",
+              "v_en": "8-inch swivel touchscreen"
+            },
+            {
+              "k": "روش",
+              "v": "رفرکشن خودکار و توپوگرافی",
+              "k_en": "Method",
+              "v_en": "Autorefraction and topography"
+            },
+            {
+              "k": "خروجی گزارش",
+              "v": "PDF و چاپ",
+              "k_en": "Report formats",
+              "v_en": "PDF and print"
+            },
+            {
+              "k": "اتصال",
+              "v": "USB و شبکه",
+              "k_en": "Connectivity",
+              "v_en": "USB and Ethernet"
+            }
+          ]
+        }
+      ],
+      "long": [
+        "سرالیکس دو ابزار سنجش را روی یک میز گرد آورده است. دستگاه ترکیبی این برند بخش رفرکشن و نقشه‌برداری قرنیه را در یک بدنه جای می‌دهد."
+      ],
+      "long_en": [
+        "Ceralix brings two instruments to one workstation. Its combined unit houses a refractor and a corneal topographer."
+      ]
+    },
+    {
+      "slug": "pulsena",
+      "name": "Pulsena",
+      "country": "فنلاند",
+      "country_en": "Finland",
+      "category": "tonometry",
+      "summary": "تونومترهای دستی در دو اندازه برای مطب و مراکز سیار",
+      "summary_en": "Handheld tonometers for clinics and mobile teams",
+      "aliases": [
+        "پالسنا"
+      ],
+      "products": [
+        {
+          "fa": "تونومتر دستی PS-20",
+          "en": "PS-20 Tonometer",
+          "model": "PS-20",
+          "year": 2024,
+          "description": "در PS-20 سوابق هر نوبت روی نمایشگر رنگی فهرست می‌شوند. پایهٔ رومیزی هم جای شارژ دستگاه است و هم محل اتصال آن به رایانه برای انتقال گزارش‌ها.",
+          "description_en": "The PS-20 lists saved sessions on a colour screen. Its desktop cradle charges the unit and connects it to a computer for report transfer.",
+          "specs": [
+            {
+              "k": "طراحی",
+              "v": "دستی",
+              "k_en": "Design",
+              "v_en": "Handheld"
+            },
+            {
+              "k": "نمایشگر",
+              "v": "رنگی ۲٫۴ اینچی",
+              "k_en": "Display",
+              "v_en": "2.4-inch colour display"
+            },
+            {
+              "k": "ثبت اطلاعات",
+              "v": "۲۰۰ رکورد",
+              "k_en": "Record storage",
+              "v_en": "200 records"
+            },
+            {
+              "k": "وزن",
+              "v": "۱۸۰ گرم",
+              "k_en": "Weight",
+              "v_en": "180 g"
+            },
+            {
+              "k": "منبع تغذیه",
+              "v": "باتری شارژی",
+              "k_en": "Power supply",
+              "v_en": "Rechargeable battery"
+            },
+            {
+              "k": "اتصال",
+              "v": "پایهٔ USB-C",
+              "k_en": "Connectivity",
+              "v_en": "USB-C dock"
+            }
+          ]
+        },
+        {
+          "fa": "تونومتر دستی PS-10",
+          "en": "PS-10 Tonometer",
+          "model": "PS-10",
+          "year": 2022,
+          "description": "PS-10 در یک کیف باریک جای می‌گیرد و با باتری قابل تعویض عرضه می‌شود. نمایشگر تک‌رنگ آن آخرین مقادیر ذخیره‌شده را بدون نیاز به رایانه نشان می‌دهد.",
+          "description_en": "The PS-10 fits in a slim case and runs on replaceable batteries. Its monochrome screen shows recent records without a computer.",
+          "specs": [
+            {
+              "k": "طراحی",
+              "v": "دستی",
+              "k_en": "Design",
+              "v_en": "Handheld"
+            },
+            {
+              "k": "نمایشگر",
+              "v": "تک‌رنگ ۱٫۸ اینچی",
+              "k_en": "Display",
+              "v_en": "1.8-inch monochrome display"
+            },
+            {
+              "k": "ثبت اطلاعات",
+              "v": "۵۰ رکورد",
+              "k_en": "Record storage",
+              "v_en": "50 records"
+            },
+            {
+              "k": "وزن",
+              "v": "۱۴۵ گرم",
+              "k_en": "Weight",
+              "v_en": "145 g"
+            },
+            {
+              "k": "منبع تغذیه",
+              "v": "دو باتری نیم‌قلمی",
+              "k_en": "Power supply",
+              "v_en": "2 AAA batteries"
+            },
+            {
+              "k": "اتصال",
+              "v": "بدون اتصال رایانه",
+              "k_en": "Connectivity",
+              "v_en": "No computer connection"
+            }
+          ]
+        }
+      ],
+      "long": [
+        "پالسنا دو تونومتر دستی با ابعاد متفاوت عرضه می‌کند. هنگام مقایسهٔ مدل‌ها می‌توانید اندازهٔ بدنه و لوازم همراه هر دستگاه را بررسی کنید."
+      ],
+      "long_en": [
+        "Pulsena makes two sizes of handheld tonometer. Compare the dimensions and accessories of each model below."
+      ]
+    },
+    {
+      "slug": "oculyn",
+      "name": "Oculyn",
+      "country": "آمریکا",
+      "country_en": "USA",
+      "category": "optics",
+      "summary": "لنزهای غیرتماسی برای معاینه با اسلیت‌لمپ",
+      "summary_en": "Non-contact lenses for slit lamp examinations",
+      "aliases": [
+        "اکولین"
+      ],
+      "products": [
+        {
+          "fa": "لنز غیرتماسی اسلیت‌لمپ 90D",
+          "en": "90D Slit Lamp Lens",
+          "model": "90D",
+          "year": 2023,
+          "description": "عدسی 90D درون یک حلقهٔ کم‌ارتفاع با لبهٔ بافت‌دار قرار دارد. علامت سفید روی بدنه و کد روی درپوش برای پیدا کردن لنز میان عدسی‌های دیگر طراحی شده‌اند.",
+          "description_en": "The 90D lens sits in a low-profile ring with a textured rim. A white mark on the housing and a labelled lid distinguish it from other lenses in a tray.",
+          "specs": [
+            {
+              "k": "نوع عدسی",
+              "v": "غیرتماسی اسلیت‌لمپ",
+              "k_en": "Lens type",
+              "v_en": "Non-contact slit lamp"
+            },
+            {
+              "k": "جنس عدسی",
+              "v": "شیشهٔ اپتیکی",
+              "k_en": "Lens material",
+              "v_en": "Optical glass"
+            },
+            {
+              "k": "پوشش",
+              "v": "ضدبازتاب چندلایه",
+              "k_en": "Finish",
+              "v_en": "Multilayer anti-reflective"
+            },
+            {
+              "k": "نگهدارنده",
+              "v": "حلقهٔ بافت‌دار",
+              "k_en": "Holder",
+              "v_en": "Textured ring"
+            },
+            {
+              "k": "بسته‌بندی",
+              "v": "جعبهٔ تکی با درپوش",
+              "k_en": "Packaging",
+              "v_en": "Single case with lid"
+            }
+          ]
+        }
+      ],
+      "long": [
+        "اکولین لنزهای معاینه را برای کار در کنار اسلیت‌لمپ طراحی می‌کند. لنز ۹۰ دیوپتری این مجموعه با قاب محافظ عرضه می‌شود."
+      ],
+      "long_en": [
+        "Oculyn designs examination lenses for use with a slit lamp. Its 90-dioptre lens comes with a protective case."
+      ]
+    }
+  ]
+}

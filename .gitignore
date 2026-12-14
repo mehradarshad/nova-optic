@@ -1,0 +1,15 @@
+.env
+.env.*
+.DS_Store
+.claude/
+.idea/
+.vscode/
+__pycache__/
+*.py[cod]
+.venv/
+dist/
+preview.html
+nova-optic-preview.html
+images-needed.txt
+src/archive/
+*.zip

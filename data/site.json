@@ -1,0 +1,158 @@
+{
+  "name_fa": "نوا اپتیک",
+  "name_en": "Nova Optic",
+  "nav": [
+    {
+      "title": "صفحه اصلی",
+      "url": "/",
+      "icon": "home"
+    },
+    {
+      "title": "محصولات",
+      "url": "/products/",
+      "icon": "glasses",
+      "mega": true
+    },
+    {
+      "title": "کاتالوگ",
+      "url": "/catalog/",
+      "icon": "book"
+    },
+    {
+      "title": "برندها",
+      "url": "/brands/",
+      "icon": "globe"
+    },
+    {
+      "title": "اخبار و رویدادها",
+      "url": "/news/",
+      "icon": "news"
+    },
+    {
+      "title": "درباره ما",
+      "url": "/about/",
+      "icon": "building"
+    },
+    {
+      "title": "تماس با ما",
+      "url": "/contact/",
+      "icon": "phone"
+    }
+  ],
+  "nav_en": [
+    "Home",
+    "Products",
+    "Catalogue",
+    "Brands",
+    "News & Events",
+    "About us",
+    "Contact"
+  ],
+  "slides": [
+    {
+      "image": "hero-optics",
+      "url": "/category/diagnostics/",
+      "eyebrow": "تشخیص و تصویربرداری",
+      "title": "اسلیت‌لمپ‌های پریوکس",
+      "text": "مدل‌های رومیزی، دوربین‌دار و قابل حمل را برای اتاق معاینه مقایسه کنید.",
+      "cta": "مشاهدهٔ دستگاه‌ها"
+    },
+    {
+      "image": "hero-room",
+      "url": "/category/units/",
+      "eyebrow": "یونیت و مبلمان",
+      "title": "چیدمان اتاق معاینه",
+      "text": "یونیت، میز دستگاه و صندلی را متناسب با ابعاد مطب انتخاب کنید.",
+      "cta": "مشاهدهٔ یونیت‌ها"
+    },
+    {
+      "image": "slide-3",
+      "url": "/category/refraction/",
+      "eyebrow": "بینایی‌سنجی",
+      "title": "تجهیز اتاق معاینه",
+      "text": "از چارت بینایی تا فروپتر و جعبهٔ عدسی، تجهیزات اتاق رفرکشن را یک‌جا ببینید.",
+      "cta": "مشاهدهٔ تجهیزات"
+    }
+  ],
+  "slides_en": [
+    {
+      "eyebrow": "Diagnostics",
+      "title": "Perivex slit lamps",
+      "text": "Compare desktop, imaging and portable slit lamps for your practice.",
+      "cta": "Explore devices"
+    },
+    {
+      "eyebrow": "Units and furniture",
+      "title": "Plan your practice",
+      "text": "Find a unit, instrument table and chair to fit your examination room.",
+      "cta": "Explore units"
+    },
+    {
+      "eyebrow": "Optometry",
+      "title": "The refraction room",
+      "text": "Explore phoropters, trial lenses and acuity charts for your practice.",
+      "cta": "View equipment"
+    }
+  ],
+  "description_fa": "از انتخاب دستگاه و چیدمان اتاق معاینه تا نصب و آموزش، نوا اپتیک همراه مطب‌ها و مراکز چشم‌پزشکی است.",
+  "description_en": "Nova Optic helps eye care teams select equipment, plan examination rooms and train staff on site.",
+  "office": {
+    "email": "hello@novaoptic.example",
+    "phone": "۰۲۱ ۰۰۰۰ ۰۰۰۰",
+    "phone_en": "021 0000 0000",
+    "address": "شهر نمونه، بلوار دیدار، ساختمان آیریس، طبقهٔ دوم",
+    "address_en": "Iris Building, 2nd floor, Didar Boulevard, Example City",
+    "hours": "شنبه تا چهارشنبه، ۹ تا ۱۷",
+    "hours_en": "Saturday to Wednesday, 9 am to 5 pm"
+  },
+  "services": [
+    {
+      "icon": "glasses",
+      "title": "مشاورهٔ انتخاب دستگاه",
+      "title_en": "Equipment selection",
+      "body": "مدل‌ها را با توجه به نوع معاینه، فضای مطب و بودجهٔ مرکز مقایسه می‌کنیم.",
+      "body_en": "Compare models for your examinations, available space and budget."
+    },
+    {
+      "icon": "units",
+      "title": "چیدمان و راه‌اندازی",
+      "title_en": "Planning and installation",
+      "body": "جای یونیت، میز دستگاه و مسیر رفت‌وآمد بیمار را پیش از نصب مشخص می‌کنیم.",
+      "body_en": "Plan the chair, instrument table and patient access before installation."
+    },
+    {
+      "icon": "book",
+      "title": "آموزش تیم مطب",
+      "title_en": "Staff training",
+      "body": "در یک جلسهٔ عملی، کار با دستگاه و تنظیمات روزمره‌اش را با تیم مطب تمرین می‌کنیم.",
+      "body_en": "Practise everyday tasks and instrument settings in a hands-on session."
+    },
+    {
+      "icon": "clock",
+      "title": "بازدید دوره‌ای",
+      "title_en": "Routine visits",
+      "body": "تقویم بازدید دستگاه‌ها را با ساعت کار مطب هماهنگ می‌کنیم.",
+      "body_en": "Plan service visits around your regular clinic hours."
+    }
+  ],
+  "faq": [
+    {
+      "q": "برای تجهیز مطب چه اطلاعاتی لازم است؟",
+      "a": "نوع معاینه‌ها، ابعاد اتاق و فهرست دستگاه‌های موجود را مشخص کنید. این اطلاعات به انتخاب یونیت و میز متناسب با فضای مطب کمک می‌کند.",
+      "q_en": "What do I need to plan a new practice?",
+      "a_en": "Start with the types of examinations, room dimensions and existing instruments. These help determine the right unit and table size."
+    },
+    {
+      "q": "چطور محصولات یک برند را پیدا کنم؟",
+      "a": "در بخش برندها، نام سازنده را انتخاب کنید و دکمهٔ «مشاهدهٔ محصولات» را بزنید. در صفحهٔ بعد فقط دستگاه‌های همان برند را می‌بینید.",
+      "q_en": "How can I find equipment from one brand?",
+      "a_en": "Choose a manufacturer under Brands and select View products to see its equipment."
+    },
+    {
+      "q": "از کجا کاتالوگ را دانلود کنم؟",
+      "a": "در صفحهٔ کاتالوگ، دکمهٔ «دانلود کاتالوگ» را بزنید. در این نسخهٔ نمایشی می‌توانید فهرست کامل دستگاه‌ها را در بخش محصولات ببینید.",
+      "q_en": "Where can I download the catalogue?",
+      "a_en": "Select Download catalogue on the Catalogue page. In this demo, you can browse the full equipment list under Products."
+    }
+  ]
+}

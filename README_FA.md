@@ -2,7 +2,7 @@
 
 کاتالوگ دوزبانهٔ تجهیزات چشم‌پزشکی با جستجوی فارسی و انگلیسی، فهرست سازندگان، مشخصات دستگاه‌ها و آرشیو رویدادها. نام نوا اپتیک عنوان این پروژهٔ طراحی است. برندها، مدل‌ها، تاریخچه، خدمات و راه‌های ارتباطی شرکت فرضی‌اند. فرم مشاوره متن را در همان صفحه پیش‌نمایش می‌دهد و آن را به جایی ارسال نمی‌کند.
 
-[**مشاهدهٔ دموی آنلاین**](https://optic-novin.mehradarshad.workers.dev/) · [English](README.md)
+[**مشاهدهٔ دموی آنلاین**](https://optic-novin.mehradarshad.workers.dev/) · [دانلود نسخهٔ آفلاین (ZIP)](https://github.com/mehradarshad/mehradarshad/releases/download/portfolio-demos-v1/nova-optic-offline.zip) · [English](README.md)
 
 ![مقایسهٔ دو مدل فرضی در نوا اپتیک](docs/cover.png)
 
@@ -12,7 +12,7 @@
 
 ## نسخهٔ آفلاین
 
-بعد از اجرای `python3 build.py` فایل `nova-optic-preview.html` را در مرورگر باز کنید. این پیش‌نمایش، هر دو زبان و دارایی‌های نمایشی را در یک فایل دارد.
+[فایل زیپ](https://github.com/mehradarshad/mehradarshad/releases/download/portfolio-demos-v1/nova-optic-offline.zip) را از حالت فشرده خارج کنید و فایل `nova-optic-preview.html` را در مرورگر باز کنید. این پیش‌نمایش، هر دو زبان و دارایی‌های نمایشی را در یک فایل دارد.
 
 ## ساخت و اجرای نسخهٔ کامل
 

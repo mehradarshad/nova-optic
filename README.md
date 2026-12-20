@@ -2,16 +2,18 @@
 
 A Persian and English catalogue for a fictional ophthalmic equipment company. The Python build turns one dataset into searchable pages for 48 devices, 24 brands and six categories. Search, comparison and the contact preview run in the browser.
 
-[راهنمای فارسی](README_FA.md) · [Image guide](IMAGES.md) · [Sample brands](BRANDS.md)
+[**Open the live demo**](https://optic-novin.mehradarshad.workers.dev/) · [راهنمای فارسی](README_FA.md) · [Image guide](IMAGES.md) · [Sample brands](BRANDS.md)
 
 ![A comparison of two fictional Perivex slit lamps](docs/cover.png)
 
-## Explore the demo
+## Try the live catalogue
+
+Switch to English or stay in Persian. Search for `PV-16`, open the product and compare it with `PV-50`. Select the differences filter to see what changes between the two models.
+
+## Build the offline demo
 
 1. Run `python3 build.py` with Python 3.11 or newer. The builder uses the standard library.
 2. Open the generated `nova-optic-preview.html` in a browser. Both languages, the search index and illustrations are embedded.
-3. Search for `PV-16` or `pv۱۶`. Open the product, choose **Compare**, then find `PV-50`. Toggle the differences filter to hide identical rows such as the light source.
-4. Switch languages to explore the right-to-left and left-to-right layouts.
 
 For the full site, serve the generated directory at the root of a domain. A subdirectory such as a project path on GitHub Pages needs URL changes.
 
